@@ -60,17 +60,17 @@ export async function POST(
       return NextResponse.json({ error: 'Workout not found' }, { status: 404 });
     }
 
-    // Check if already at max capacity
+    const body = await request.json().catch(() => ({}));
+    const targetUserId = session.is_admin && body.user_id ? body.user_id : session.id;
+
+    // Admins may manage the participant list even when the class is full.
     const registrations = await db.getRegistrationsForWorkout(workoutId);
-    if (registrations.length >= workout.max_participants) {
+    if (!session.is_admin && registrations.length >= workout.max_participants) {
       return NextResponse.json(
         { error: 'Workout is at maximum capacity' },
         { status: 400 }
       );
     }
-
-    const body = await request.json().catch(() => ({}));
-    const targetUserId = session.is_admin && body.user_id ? body.user_id : session.id;
 
     const registration = await db.registerForWorkout(workoutId, targetUserId);
 

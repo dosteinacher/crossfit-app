@@ -63,8 +63,9 @@ export default function EditWorkoutPage() {
         setParticipants(workout.participants || []);
 
         const workoutDate = new Date(workout.date);
-        setDate(workoutDate.toISOString().split('T')[0]);
-        setTime(workoutDate.toTimeString().slice(0, 5));
+        const pad = (value: number) => String(value).padStart(2, '0');
+        setDate(`${workoutDate.getFullYear()}-${pad(workoutDate.getMonth() + 1)}-${pad(workoutDate.getDate())}`);
+        setTime(`${pad(workoutDate.getHours())}:${pad(workoutDate.getMinutes())}`);
       } else {
         setError('Workout not found');
       }
@@ -278,6 +279,7 @@ export default function EditWorkoutPage() {
                 submitLabel="Save changes"
                 loadingLabel="Saving…"
                 onCancel={() => router.back()}
+                showMobileDetails
                 moreOptions={moreOptions}
               />
             </div>

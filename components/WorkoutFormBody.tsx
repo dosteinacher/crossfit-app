@@ -36,6 +36,7 @@ export default function WorkoutFormBody({
   loadingLabel,
   onCancel,
   showStartScreen = false,
+  showMobileDetails = false,
   moreOptions,
 }: {
   title: string;
@@ -55,6 +56,8 @@ export default function WorkoutFormBody({
   onCancel: () => void;
   /** Create has a dedicated phone start screen (Type it now / Paste / Copy an old workout); Edit goes straight to the editor. */
   showStartScreen?: boolean;
+  /** Show editable workout details above the mobile editor when there is no create start screen. */
+  showMobileDetails?: boolean;
   /** Attendee pre-select (Create) or participant management (Edit), shown in the same collapsed "More options". */
   moreOptions: React.ReactNode;
 }) {
@@ -176,6 +179,44 @@ export default function WorkoutFormBody({
                   {title || 'Untitled workout'}
                 </p>
                 <span className="w-10 shrink-0" aria-hidden="true" />
+              </div>
+            )}
+
+            {showMobileDetails && (
+              <div className="mt-3 flex flex-wrap gap-2">
+                <label className="min-h-12 flex-1 rounded-sm border border-line bg-paper px-3 py-1.5">
+                  <span className="block text-[11px] font-bold text-ink-2">Date</span>
+                  <input
+                    type="date"
+                    value={date}
+                    onChange={(e) => onDateChange(e.target.value)}
+                    required
+                    lang="de-CH"
+                    className="w-full bg-transparent text-sm font-semibold text-ink focus:outline-none"
+                  />
+                </label>
+                <label className="min-h-12 flex-1 rounded-sm border border-line bg-paper px-3 py-1.5">
+                  <span className="block text-[11px] font-bold text-ink-2">Time</span>
+                  <input
+                    type="time"
+                    value={time}
+                    onChange={(e) => onTimeChange(e.target.value)}
+                    required
+                    className="w-full bg-transparent text-sm font-semibold text-ink focus:outline-none"
+                  />
+                </label>
+                <label className="min-h-12 flex-1 rounded-sm border border-line bg-paper px-3 py-1.5">
+                  <span className="block text-[11px] font-bold text-ink-2">Max people</span>
+                  <input
+                    type="number"
+                    min={1}
+                    step={1}
+                    value={maxParticipants}
+                    onChange={(e) => onMaxParticipantsChange(e.target.value)}
+                    required
+                    className="w-full bg-transparent text-sm font-semibold text-ink focus:outline-none"
+                  />
+                </label>
               </div>
             )}
 
