@@ -179,6 +179,23 @@ export default function WorkoutFormBody({
               </div>
             )}
 
+            {!showStartScreen && (
+              <Card className="mb-3">
+                <label htmlFor="workout-title-mobile-edit" className="mb-1.5 block text-sm font-bold text-ink">
+                  Title
+                </label>
+                <input
+                  id="workout-title-mobile-edit"
+                  type="text"
+                  value={title}
+                  onChange={(e) => onTitleChange(e.target.value)}
+                  placeholder="e.g., Monday Morning WOD"
+                  required
+                  className="min-h-12 w-full rounded-sm border border-line bg-paper px-3 py-2 text-base text-ink placeholder:text-ink-2 focus:border-ink focus:outline-none focus:ring-[3px] focus:ring-ink/15"
+                />
+              </Card>
+            )}
+
             <div className="mt-3 flex rounded-sm border border-line bg-paper p-1">
               <button
                 type="button"
