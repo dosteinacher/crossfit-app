@@ -133,7 +133,7 @@ export default async function WODPage() {
                 {/* Workout footer */}
                 <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-line-2 pt-4">
                   <p className="text-sm text-ink-2">
-                    Coach <span className="font-bold text-ink">{workout.creator_name}</span>
+                    Created by <span className="font-bold text-ink">{workout.creator_name}</span>
                   </p>
                   <span className="text-sm text-ink-2">
                     {workout.registered_count}/{workout.max_participants} participants
