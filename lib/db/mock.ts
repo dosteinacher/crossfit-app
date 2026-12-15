@@ -190,8 +190,13 @@ export class Database {
   }
 
   async getWorkoutsByDateRange(startDate: string, endDate: string): Promise<Workout[]> {
+    const now = new Date().toISOString();
     return mockWorkouts
-      .filter((w) => w.date >= startDate && w.date <= endDate)
+      .filter((w) =>
+        w.date >= startDate &&
+        w.date <= endDate &&
+        (!w.deleted_at || w.deleted_at > now)
+      )
       .sort((a, b) => a.date.localeCompare(b.date));
   }
 

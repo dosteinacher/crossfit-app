@@ -1,21 +1,16 @@
-import WodScreenWake from '@/components/WodScreenWake';
-import WodClock from '@/components/WodClock';
 import { db } from '@/lib/db';
 import { format } from 'date-fns';
 import { Metadata } from 'next';
 import Image from 'next/image';
+import WorkoutFormatStamps from '@/components/WorkoutFormatStamps';
 import { Workout } from '@/lib/types';
 
-// ISR: Regenerate page every 30 seconds
+// Refresh the public schedule regularly without requiring a TV-specific reload.
 export const revalidate = 30;
 
-// Meta refresh for browser auto-reload (Smart TV compatible)
 export const metadata: Metadata = {
   title: 'Workout of the Day - PURE',
-  other: {
-    'http-equiv': 'refresh',
-    content: '30',
-  },
+  description: "Today's workouts at PURE.",
 };
 
 async function getWorkoutsForToday() {
@@ -50,39 +45,39 @@ export default async function WODPage() {
   const workouts = await getWorkoutsForToday();
 
   return (
-    <div className="wod-screen min-h-screen bg-canvas px-8 py-4 text-ink">
-      <WodScreenWake />
+    <div className="min-h-screen bg-pure-bg px-4 py-8 text-ink">
       {/* Header */}
-      <div className="max-w-6xl mx-auto mb-1">
-        <div className="flex items-center justify-between mb-2 gap-4">
-          <div className="flex items-start gap-4 min-w-0">
-            <Image
-              src="/go-pure-logo.png"
-              alt="PURE"
-              width={140}
-              height={40}
-              className="h-9 w-auto max-h-9 shrink-0 object-contain object-left navbar-brand-spin"
-              priority
-            />
-            <div className="min-w-0">
-              <h1 className="mb-2 font-display text-4xl font-extrabold text-ink">
-                Workout of the Day
-              </h1>
-            </div>
-          </div>
-          <WodClock />
+      <header className="mx-auto mb-8 max-w-4xl">
+        <div className="mb-6 flex items-center gap-4">
+          <Image
+            src="/go-pure-logo-dark.png"
+            alt="PURE"
+            width={140}
+            height={40}
+            className="h-9 w-auto max-h-9 shrink-0 object-contain object-left"
+            priority
+          />
+          <span className="rounded-full bg-lime px-3 py-1 text-xs font-bold uppercase tracking-wider text-ink">
+            Today at PURE
+          </span>
         </div>
-        <div className="h-1 rounded-full bg-gradient-to-r from-lime to-ink-2"></div>
-      </div>
+        <h1 className="font-display text-4xl font-extrabold text-ink sm:text-5xl">
+          Workout of the Day
+        </h1>
+        <p className="mt-2 text-base text-ink-2">
+          {format(new Date(), 'EEEE, MMMM d')}
+        </p>
+        <div className="mt-6 h-px bg-line-2" />
+      </header>
 
       {/* Workouts */}
-      <div className="max-w-6xl mx-auto space-y-4 mt-2">
+      <main className="mx-auto max-w-4xl space-y-4">
         {workouts.length === 0 ? (
-          <div className="rounded-lg border border-line bg-paper p-8 text-center shadow-card">
-            <h2 className="mb-3 font-display text-3xl font-extrabold text-ink">
+          <div className="rounded-lg border border-line bg-paper p-8 text-center">
+            <h2 className="mb-3 font-display text-2xl font-extrabold text-ink">
               No Workouts Scheduled
             </h2>
-            <p className="text-xl text-ink-2">
+            <p className="text-base text-ink-2">
               Check back tomorrow for the next workout!
             </p>
           </div>
@@ -94,99 +89,65 @@ export default async function WODPage() {
             return (
               <div
                 key={workout.id}
-                className="rounded-lg border border-line bg-paper p-4 shadow-card"
+                className="rounded-lg border border-line bg-paper p-5 shadow-sm sm:p-6"
               >
-                {/* Workout header - all on one line, no wrap */}
-                <div className="flex items-center gap-4 mb-3 flex-nowrap min-w-0">
-                  <div className="shrink-0 rounded-sm bg-lime px-2 py-1 text-3xl font-extrabold tabular-nums text-ink">
+                <div className="mb-4 flex flex-wrap items-center gap-3">
+                  <div className="shrink-0 rounded-sm bg-lime px-2.5 py-1 text-sm font-extrabold uppercase tracking-wide text-ink">
                     #{index + 1}
                   </div>
-                  <div className="flex items-center gap-3 min-w-0 flex-1 flex-nowrap overflow-hidden">
+                  <div className="flex min-w-0 flex-1 flex-wrap items-center gap-3">
                     {workout.workout_type.toLowerCase() !== 'general' && (
-                      <span className="shrink-0 rounded-sm border border-line bg-canvas px-3 py-1 text-xl font-bold text-ink-2">
+                      <span className="shrink-0 rounded-sm border border-line bg-canvas px-3 py-1 text-xs font-bold uppercase tracking-wide text-ink-2">
                         {workout.workout_type}
                       </span>
                     )}
-                    <span className="shrink-0 whitespace-nowrap text-2xl font-bold tabular-nums text-ink">
+                    <time
+                      dateTime={workoutDate.toISOString()}
+                      className="shrink-0 whitespace-nowrap text-sm font-bold tabular-nums text-ink-2"
+                    >
                       {format(workoutDate, 'h:mm a')}
-                    </span>
-                    <h2 className="min-w-0 shrink truncate font-display text-3xl font-extrabold text-ink">
+                    </time>
+                    <h2 className="min-w-0 flex-1 font-display text-2xl font-extrabold text-ink">
                       {workout.title}
                     </h2>
                   </div>
-                  <div className="flex items-center gap-2 shrink-0 whitespace-nowrap">
-                    <span className="text-xl text-ink-2">Participants</span>
-                    <span className="text-3xl font-extrabold tabular-nums text-ink">
-                      {workout.registered_count}/{workout.max_participants}
-                    </span>
-                  </div>
                 </div>
 
-                {/* Workout description: manually split into two columns when long enough.
-                    Manual split is used (instead of CSS columns-2) because some Smart-TV
-                    browsers refuse to break a single <p> across columns, leaving the
-                    right column blank. */}
-                {workout.description && (() => {
-                  const lines = workout.description.split('\n');
-                  // Up to 15 lines: single column. More: 15 on left, rest on right.
-                  const LEFT_MAX = 15;
-                  const useTwoColumns = lines.length > LEFT_MAX;
-                  const bodyClass =
-                    'whitespace-pre-wrap text-xl leading-relaxed text-ink';
+                <WorkoutFormatStamps
+                  title={workout.title}
+                  description={workout.description || ''}
+                  showScoreboard
+                />
 
-                  let leftText = workout.description;
-                  let rightText = '';
-                  if (useTwoColumns) {
-                    // Aim for 15 on the left, but nudge to a nearby blank line so
-                    // logical sections stay together (search ±3 lines around 15).
-                    let splitAt = LEFT_MAX;
-                    for (let i = 0; i < 3; i++) {
-                      if (lines[splitAt - 1] !== undefined && lines[splitAt - 1].trim() === '') break;
-                      if (lines[splitAt + i] !== undefined && lines[splitAt + i].trim() === '') {
-                        splitAt = splitAt + i + 1; // include the blank in the left side
-                        break;
-                      }
-                      if (lines[splitAt - i - 1] !== undefined && lines[splitAt - i - 1].trim() === '') {
-                        splitAt = splitAt - i;
-                        break;
-                      }
-                    }
-                    leftText = lines.slice(0, splitAt).join('\n').replace(/\s+$/, '');
-                    rightText = lines.slice(splitAt).join('\n').replace(/^\s+/, '');
-                  }
-
-                  return (
-                    <div className="mt-4 rounded-lg border border-line-2 bg-canvas p-4">
-                      <h3 className="mb-3 font-display text-2xl font-extrabold text-ink">
-                        Description
-                      </h3>
-                      {useTwoColumns ? (
-                        <div className="grid grid-cols-2 gap-8">
-                          <p className={bodyClass}>{leftText}</p>
-                          <p className={bodyClass}>{rightText}</p>
-                        </div>
-                      ) : (
-                        <p className={bodyClass}>{workout.description}</p>
-                      )}
-                    </div>
-                  );
-                })()}
+                {workout.description && (
+                  <div className="mt-4 rounded-lg border border-line-2 bg-canvas p-4">
+                    <h3 className="mb-3 font-display text-sm font-extrabold uppercase tracking-wider text-ink-2">
+                      Description
+                    </h3>
+                    <p className="whitespace-pre-wrap text-base leading-relaxed text-ink">
+                      {workout.description}
+                    </p>
+                  </div>
+                )}
 
                 {/* Workout footer */}
-                <div className="mt-3 flex items-center justify-between border-t border-line-2 pt-3">
-                  <p className="text-xl text-ink-2">
-                    Created by <span className="font-bold text-ink">{workout.creator_name}</span>
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-line-2 pt-4">
+                  <p className="text-sm text-ink-2">
+                    Coach <span className="font-bold text-ink">{workout.creator_name}</span>
                   </p>
+                  <span className="text-sm text-ink-2">
+                    {workout.registered_count}/{workout.max_participants} participants
+                  </span>
                   {workoutDate < now ? (
-                    <span className="rounded-sm bg-canvas px-3 py-1 text-xl font-bold text-ink-2">
+                    <span className="rounded-full bg-canvas px-3 py-1 text-xs font-bold uppercase tracking-wide text-ink-2">
                       Completed
                     </span>
                   ) : workoutDate > now ? (
-                    <span className="rounded-sm bg-lime px-3 py-1 text-xl font-bold text-ink">
+                    <span className="rounded-full bg-lime px-3 py-1 text-xs font-bold uppercase tracking-wide text-ink">
                       Upcoming
                     </span>
                   ) : (
-                    <span className="rounded-sm bg-ink px-3 py-1 text-xl font-bold text-white">
+                    <span className="rounded-full bg-ink px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
                       In Progress
                     </span>
                   )}
@@ -195,17 +156,17 @@ export default async function WODPage() {
             );
           })
         )}
-      </div>
+      </main>
 
       {/* Footer */}
-      <div className="max-w-6xl mx-auto mt-6 text-center">
+      <div className="mx-auto mt-10 max-w-4xl text-center">
         <a
           href="https://go-pure.ch/login"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block rounded-sm border border-line bg-paper px-6 py-3 shadow-card transition-colors hover:border-ink hover:bg-canvas"
+          className="inline-block rounded-sm border border-line bg-paper px-5 py-3 transition-colors hover:border-ink hover:bg-canvas"
         >
-          <p className="text-xl font-bold text-ink">
+          <p className="text-sm font-bold text-ink">
             go-pure.ch login
           </p>
         </a>

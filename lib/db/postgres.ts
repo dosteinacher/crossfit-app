@@ -313,6 +313,7 @@ export class PostgresDatabase {
     const result = await sql`
       SELECT * FROM workouts 
       WHERE date >= ${startDate} AND date <= ${endDate}
+        AND (deleted_at IS NULL OR deleted_at > NOW())
       ORDER BY date ASC
     `;
     return result.rows.map(row => this.mapWorkout(row));
