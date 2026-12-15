@@ -159,16 +159,22 @@ export default async function WODPage() {
       </main>
 
       {/* Footer */}
-      <div className="mx-auto mt-10 max-w-4xl text-center">
+      <div className="mx-auto mt-10 flex max-w-4xl flex-wrap items-center justify-center gap-3">
+        <a
+          href="/api/workouts/today"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-block rounded-sm border border-line bg-paper px-5 py-3 text-sm font-bold text-ink transition-colors hover:border-ink hover:bg-canvas"
+        >
+          Today&apos;s workouts JSON
+        </a>
         <a
           href="https://go-pure.ch/login"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-block rounded-sm border border-line bg-paper px-5 py-3 transition-colors hover:border-ink hover:bg-canvas"
         >
-          <p className="text-sm font-bold text-ink">
-            go-pure.ch login
-          </p>
+          <span className="text-sm font-bold text-ink">go-pure.ch login</span>
         </a>
       </div>
     </div>
