@@ -113,6 +113,7 @@ export default function TimerPanel({
   const audioContextRef = useRef<AudioContext | null>(null);
   const audioOutputRef = useRef<{ context: AudioContext; node: AudioNode } | null>(null);
   const audioWarningRef = useRef(false);
+  const speechWarningRef = useRef(false);
   const lastCueElapsedRef = useRef<number | null>(null);
   const advanceRef = useRef(onAutoAdvance);
   const skipTimerRestoreRef = useRef(false);
@@ -349,6 +350,28 @@ export default function TimerPanel({
     });
   }, [ensureAudioContext, preferencesLoaded, soundEnabled, volume]);
 
+  const playAnnouncement = useCallback((text: string, fallbackCue: TimerCue, secondsLeft = 0) => {
+    if (!preferencesLoaded || !soundEnabled) return;
+    if (typeof window === 'undefined' || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+      playCue(fallbackCue, secondsLeft);
+      return;
+    }
+
+    try {
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = 'en-US';
+      utterance.volume = VOLUME_GAIN[volume];
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(utterance);
+    } catch (speechError) {
+      if (!speechWarningRef.current) {
+        speechWarningRef.current = true;
+        console.warn('Interval timer speech is unavailable:', speechError);
+      }
+      playCue(fallbackCue, secondsLeft);
+    }
+  }, [playCue, preferencesLoaded, soundEnabled, volume]);
+
   useEffect(() => {
     if (!timerLoaded || !preferencesLoaded || !running) return;
     let cue: { cue: TimerCue; secondsLeft: number } | null = null;
@@ -360,13 +383,23 @@ export default function TimerPanel({
     }
     if (!cue || lastCueElapsedRef.current === elapsed) return;
     lastCueElapsedRef.current = elapsed;
-    playCue(cue.cue, cue.secondsLeft);
-  }, [configuration, elapsed, mode, playCue, preferencesLoaded, running, timer, timerLoaded, timerState?.segLeft]);
+    if (cue.cue === 'phaseStart-rest') {
+      playAnnouncement('Rest', cue.cue, cue.secondsLeft);
+    } else if (cue.cue === 'finish') {
+      playAnnouncement('Well done. Go Pure.', cue.cue, cue.secondsLeft);
+    } else {
+      playCue(cue.cue, cue.secondsLeft);
+    }
+  }, [configuration, elapsed, mode, playAnnouncement, playCue, preferencesLoaded, running, timer, timerLoaded, timerState?.segLeft]);
 
   useEffect(() => {
     if (preCountdown === null || preCountdown < 1 || preCountdown > 3) return;
-    playCue('tick', preCountdown);
-  }, [preCountdown, playCue]);
+    if (preCountdown === 1) {
+      playAnnouncement('Go', 'tick', preCountdown);
+    } else {
+      playCue('tick', preCountdown);
+    }
+  }, [playAnnouncement, playCue, preCountdown]);
 
   useEffect(() => {
     if (!running) return;
