@@ -115,6 +115,7 @@ export default function TimerPanel({
   const audioWarningRef = useRef(false);
   const speechWarningRef = useRef(false);
   const lastCueElapsedRef = useRef<number | null>(null);
+  const initialCountdownRef = useRef(false);
   const advanceRef = useRef(onAutoAdvance);
   const skipTimerRestoreRef = useRef(false);
 
@@ -383,23 +384,23 @@ export default function TimerPanel({
     }
     if (!cue || lastCueElapsedRef.current === elapsed) return;
     lastCueElapsedRef.current = elapsed;
-    if (cue.cue === 'phaseStart-rest') {
+    const suppressInitialWorkCue = elapsed === 0 && initialCountdownRef.current;
+    if (elapsed === 0) initialCountdownRef.current = false;
+    if (cue.cue === 'phaseStart-work') {
+      if (!suppressInitialWorkCue) playAnnouncement('Go', cue.cue, cue.secondsLeft);
+    } else if (cue.cue === 'phaseStart-rest' && timerState?.seg?.phase !== 'prep') {
       playAnnouncement('Rest', cue.cue, cue.secondsLeft);
     } else if (cue.cue === 'finish') {
       playAnnouncement('Well done. Go Pure.', cue.cue, cue.secondsLeft);
     } else {
       playCue(cue.cue, cue.secondsLeft);
     }
-  }, [configuration, elapsed, mode, playAnnouncement, playCue, preferencesLoaded, running, timer, timerLoaded, timerState?.segLeft]);
+  }, [configuration, elapsed, mode, playAnnouncement, playCue, preferencesLoaded, running, timer, timerLoaded, timerState?.seg?.phase, timerState?.segLeft]);
 
   useEffect(() => {
     if (preCountdown === null || preCountdown < 1 || preCountdown > 3) return;
-    if (preCountdown === 1) {
-      playAnnouncement('Go', 'tick', preCountdown);
-    } else {
-      playCue('tick', preCountdown);
-    }
-  }, [playAnnouncement, playCue, preCountdown]);
+    playCue('tick', preCountdown);
+  }, [playCue, preCountdown]);
 
   useEffect(() => {
     if (!running) return;
@@ -465,6 +466,7 @@ export default function TimerPanel({
     const timestamp = Date.now();
     const nextElapsed = Math.max(0, Math.min(end, position));
     lastCueElapsedRef.current = null;
+    initialCountdownRef.current = false;
     setPreCountdown(null);
     setAccumulated(nextElapsed);
     setStartedAt(running ? timestamp : null);
@@ -509,6 +511,8 @@ export default function TimerPanel({
   useEffect(() => {
     if (preCountdown === null) return;
     if (preCountdown <= 0) {
+      playAnnouncement('Go Pure', 'phaseStart-work');
+      initialCountdownRef.current = true;
       setPreCountdown(null);
       beginRun(done ? 0 : elapsed);
       return;
@@ -524,6 +528,7 @@ export default function TimerPanel({
     if (!timerLoaded || !preferencesLoaded) return;
     onActivity?.();
     lastCueElapsedRef.current = null;
+    initialCountdownRef.current = false;
     setPreCountdown(null);
     setAccumulated(0);
     setStartedAt(null);
@@ -586,6 +591,7 @@ export default function TimerPanel({
     const timestamp = Date.now();
     skipTimerRestoreRef.current = true;
     lastCueElapsedRef.current = null;
+    initialCountdownRef.current = false;
     setTimerOverride(nextOverride);
     setAccumulated(0);
     setStartedAt(start ? timestamp : null);
