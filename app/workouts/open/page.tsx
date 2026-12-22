@@ -269,23 +269,12 @@ function OpenLibrary() {
 }
 
 function WorkoutsTabs() {
-  // The schedule tabs live on /workouts; here they link back. The Open tab is active.
-  const tabs: Array<{ label: string; value: string }> = [
-    { label: 'Upcoming', value: 'upcoming' },
-    { label: 'All', value: 'all' },
-    { label: 'Past', value: 'past' },
-    { label: 'My Schedule', value: 'mine' },
-  ];
+  // Back to the schedule; the Workouts page itself is not changed beyond its one link here.
   return (
     <nav aria-label="Workouts" className="flex flex-wrap items-center gap-3">
-      <div className="flex gap-1 rounded-sm bg-line p-[3px]">
-        {tabs.map((t) => (
-          <Link key={t.value} href={`/workouts?filter=${t.value}`} className="flex min-h-10 items-center whitespace-nowrap rounded-[7px] px-3 text-sm font-bold text-ink-2 hover:text-ink">
-            {t.label}
-          </Link>
-        ))}
-      </div>
-      <span aria-hidden="true" className="h-8 w-px bg-[#C9CBC4]" />
+      <Link href="/workouts" className="inline-flex min-h-11 items-center rounded-sm border border-line bg-paper px-4 text-sm font-bold text-ink hover:bg-canvas">
+        ← Workouts
+      </Link>
       <span aria-current="page" className="inline-flex min-h-11 items-center rounded-sm bg-ink px-4 text-sm font-bold text-lime">★ CrossFit Open</span>
     </nav>
   );

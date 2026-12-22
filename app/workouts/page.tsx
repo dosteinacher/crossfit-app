@@ -71,12 +71,6 @@ export default function WorkoutsPage() {
   }, [filter, ratingFilter]);
 
   useEffect(() => {
-    // Links back from /workouts/open carry ?filter=… for the tab to show.
-    const requested = new URLSearchParams(window.location.search).get('filter');
-    if (requested && FILTERS.some((item) => item.value === requested)) setFilter(requested as WorkoutFilter);
-  }, []);
-
-  useEffect(() => {
     if (filter !== 'past') setRatingFilter('all');
     setSearch('');
     setPage(1);
