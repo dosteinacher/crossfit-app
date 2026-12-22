@@ -3,7 +3,7 @@
 Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gewichte: Männer/Frauen (Rx). Alle Angaben sind Rx, sofern nicht anders vermerkt.
 
 **Legende**
-- ⚠️ = Details nur teilweise bestätigt, bitte auf [games.crossfit.com/workouts/open/JAHR](https://games.crossfit.com/workouts/open) gegenprüfen.
+- ⚠️ = Details nur teilweise bestätigt (nach der Prüfung vom 22.12.2026 betrifft das kein Workout mehr).
 - 🔁 = Wiederholung eines früheren Open-Workouts.
 
 **Namensschema:** `JJ.N` (z. B. 24.2 = zweites Workout 2024). 2011–2020: 5–6 Workouts pro Open, seit 2021: 3 Workouts.
@@ -120,12 +120,12 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 - 15 Power Snatches (75/55 lb)
 
 **14.2** – AMRAP in 3-Min-Blöcken
-- 0–3 min: 10 Overhead Squats (95/65 lb) + 10 Chest-to-Bar Pull-ups
-- 3–6 min: 12 OHS + 12 C2B
-- 6–9 min: 14 + 14, usw. (+2 Reps pro Block)
+- 0–3 min: 2 Runden à 10 Overhead Squats (95/65 lb) + 10 Chest-to-Bar Pull-ups
+- 3–6 min: 2 Runden à 12 OHS + 12 C2B
+- 6–9 min: 2 Runden à 14 + 14, usw. (+2 Reps alle 3 min, so lange wie möglich)
 
 **14.3** – AMRAP 8 min
-- Deadlifts 10 (135/95), 15 (185/135), 20 (225/155), 25 (275/185), 30 (315/205), 35 (365/225 lb)
+- Deadlifts 10 (135/95 lb), 15 (185/135 lb), 20 (225/155 lb), 25 (275/185 lb), 30 (315/205 lb), 35 (365/225 lb)
 - dazwischen jeweils 15 Box Jumps (24/20 in)
 
 **14.4** – AMRAP 14 min
@@ -150,7 +150,8 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 - 1RM Clean & Jerk
 
 **15.2** 🔁 (= 14.2) – AMRAP in 3-Min-Blöcken
-- Overhead Squats (95/65 lb) + Chest-to-Bar Pull-ups, Reps steigen alle 3 min
+- 0–3 min: 2 Runden à 10 Overhead Squats (95/65 lb) + 10 Chest-to-Bar Pull-ups
+- 3–6 min: 2 Runden à 12 + 12, 6–9 min: 2 Runden à 14 + 14, usw. (+2 Reps alle 3 min)
 
 **15.3** – AMRAP 14 min
 - 7 Muscle-ups
@@ -158,8 +159,8 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 - 100 Double-unders
 
 **15.4** – AMRAP 8 min
-- 3-6-9-12… Handstand Push-ups
-- 3-6-9-12… Cleans (185/125 lb)
+- 3-6-9-12-15-18-21… Handstand Push-ups (+3 pro Runde)
+- 3-3-3-6-6-6-9… Cleans (185/125 lb) (+3 alle 3 Runden)
 
 **15.5** – For time
 - 27-21-15-9 Cal Row
@@ -172,10 +173,9 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 - 8 Bar-facing Burpees
 - 25-ft Overhead Walking Lunge
 - 8 Chest-to-Bar Pull-ups
-- (je 2 Runden Burpees, dann 2 Runden C2B)
 
-**16.2** – Start mit 4-Min-Uhr, +4 min bei Abschluss
-- 25 Toes-to-Bar, 50 Double-unders, Squat Cleans: 15 (135/85), 13 (185/115), 11 (225/145), 9 (225/145), 7 (225/145 lb)
+**16.2** – Start mit 4-Min-Uhr, +4 min bei Abschluss, bis 20 min
+- Je Runde 25 Toes-to-Bar, 50 Double-unders, dann Squat Cleans: 15 (135/85 lb), 13 (185/115 lb), 11 (225/145 lb), 9 (275/175 lb), 7 (315/205 lb)
 
 **16.3** – AMRAP 7 min
 - 10 Power Snatches (75/55 lb)
@@ -193,7 +193,7 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 
 ## 2017
 
-**17.1** – For time
+**17.1** – For time, 20 min Cap
 - 10-20-30-40-50 Dumbbell Snatches (50/35 lb)
 - je Satz 15 Burpee Box Jump-overs (24/20 in)
 
@@ -243,7 +243,7 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 - 21-15-9 Deadlifts (225/155 lb) + Handstand Push-ups
 - 21-15-9 Deadlifts (315/205 lb) + 50-ft Handstand Walk
 
-**18.5** – AMRAP 7 min
+**18.5** 🔁 (= 11.6) – AMRAP 7 min
 - 3-6-9-12… Thrusters (100/65 lb)
 - 3-6-9-12… Chest-to-Bar Pull-ups
 
@@ -253,8 +253,9 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 - 19 Wall Balls (20 lb auf 10 ft / 14 lb auf 9 ft)
 - 19 Cal Row
 
-**19.2** – Start mit 8-Min-Uhr, +4 min bei Abschluss
-- 25 Toes-to-Bar, 50 Double-unders, Squat Cleans: 15 (135/85), 13 (185/115), 11 (225/145), 9 (225/145), 7 (225/145 lb) …
+**19.2** 🔁 (= 16.2) – Start mit 8-Min-Uhr, +4 min bei Abschluss, bis 20 min
+- Je Runde 25 Toes-to-Bar, 50 Double-unders, dann Squat Cleans: 15 (135/85 lb), 13 (185/115 lb), 11 (225/145 lb), 9 (275/175 lb), 7 (315/205 lb)
+- Die ersten 2 Runden in 8 min, danach +4 min pro abgeschlossener Runde
 
 **19.3** – For time, 10 min Cap
 - 200-ft DB Overhead Lunge (50/35 lb)
@@ -286,8 +287,13 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 - 21-15-9 Deadlifts (225/155 lb) + Handstand Push-ups
 - 21-15-9 Deadlifts (315/205 lb) + 50-ft Handstand Walk
 
-**20.4** ⚠️ – For time, Box Jumps und Clean & Jerks mit steigendem Gewicht
-- 30 Box Jumps, 15 Clean & Jerks (95/65 lb), 30 Box Jumps, 15 C&J (135/85 lb), 30 Box Jumps, … (weiterer Verlauf nicht verifiziert)
+**20.4** – For time, 20 min Cap
+- 30 Box Jumps (24/20 in), 15 Clean & Jerks (95/65 lb)
+- 30 Box Jumps, 15 Clean & Jerks (135/85 lb)
+- 30 Box Jumps, 10 Clean & Jerks (185/115 lb)
+- 30 Single-leg Squats, 10 Clean & Jerks (225/145 lb)
+- 30 Single-leg Squats, 5 Clean & Jerks (275/175 lb)
+- 30 Single-leg Squats, 5 Clean & Jerks (315/205 lb)
 
 **20.5** – For time, 20 min Cap
 - 40 Muscle-ups
@@ -300,7 +306,7 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 - 1-3-6-9-15-21 Wall Walks
 - 10-30-60-90-150-210 Double-unders (abwechselnd)
 
-**21.2** 🔁 ⚠️ (vermutlich = 17.1) – For time
+**21.2** 🔁 (= 17.1) – For time, 20 min Cap
 - 10-20-30-40-50 Dumbbell Snatches (50/35 lb)
 - je Satz 15 Burpee Box Jump-overs (24/20 in)
 
@@ -349,14 +355,14 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 
 ## 2024
 
-**24.1** ⚠️ – For time, 15 min Cap
-- Dumbbell Snatches (Arm 1, dann Arm 2) abwechselnd mit Lateral Burpees über die Hantel
-- Rep-Schema absteigend (21-15-9); DB 50/35 lb
+**24.1** – For time, 15 min Cap
+- 21-15-9 Dumbbell Snatches (50/35 lb), je Runde: Arm 1, dann Lateral Burpees über die Hantel, dann Arm 2, dann Lateral Burpees
+- Also 21 Snatches Arm 1, 21 Burpees, 21 Snatches Arm 2, 21 Burpees, dann dasselbe mit 15 und 9
 
 **24.2** – AMRAP 20 min
 - 300-m Row
-- 10 Deadlifts (135/95 lb)
-- 50 Single-unders
+- 10 Deadlifts (185/125 lb)
+- 50 Double-unders
 
 **24.3** – For time, 15 min Cap
 - 5 Runden: 10 Thrusters (95/65 lb) + 10 Chest-to-Bar Pull-ups
@@ -377,10 +383,12 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 - 18 Chest-to-Bar Pull-ups, 36 Double-unders, 18 Thrusters
 - 15 Bar Muscle-ups, 30 Double-unders, 15 Thrusters
 
-**25.3** ⚠️ – For time, 20 min Cap
-- Wall Walks (je 5 zwischen den Blöcken), 50 Cal Row, 25 Deadlifts, 25 Cleans, 25 Snatches
-- Gewichte (laut einer Quelle): Männer 225/135/95 lb, Frauen 155/85/65 lb
-- Genaue Reihenfolge und Gewichte bitte offiziell prüfen
+**25.3** – For time, 20 min Cap
+- 5 Wall Walks, 50 Cal Row
+- 5 Wall Walks, 25 Deadlifts (225/155 lb)
+- 5 Wall Walks, 25 Cleans (135/85 lb)
+- 5 Wall Walks, 25 Snatches (95/65 lb)
+- 5 Wall Walks, 50 Cal Row
 
 ## 2026
 
@@ -408,6 +416,8 @@ Zusammengestellt am 22.12.2026 aus Sekundärquellen (siehe Quellen am Ende). Gew
 ---
 
 ## Hinweise zur Zuverlässigkeit
+
+- **Geprüft am 22.12.2026** gegen games.crossfit.com, crossfit.com (Workout of the Day) und Sekundärquellen. Korrigiert: 14.2/15.2 (je 2 Runden pro 3-Min-Block), 15.4 (Cleans 3-3-3-6-6-6-9), 16.1 (eine Runde = Lunge, 8 Burpees, Lunge, 8 C2B), 16.2/19.2 (Squat Cleans 9 @ 275/175 und 7 @ 315/205 lb), 17.1 und 21.2 (20 min Cap), 18.5 (Wiederholung von 11.6), 19.2 (Wiederholung von 16.2), 20.4 (vollständig), 24.1 (vollständig), 24.2 (Rx: 185/125 lb, Double-unders statt Scaled), 25.3 (vollständig). 2026 vollständig bestätigt.
 
 - 2011–2019: aus zwei unabhängigen Quellen abgeglichen (Barbells & Beards, Bolder Athlete). Bei Abweichungen wurde Barbells & Beards bevorzugt.
 - 2020–2023: Bolder Athlete, Greatist (2022) und Web-Suchen; 20.4 ist nicht vollständig bestätigt.

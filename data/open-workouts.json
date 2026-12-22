@@ -398,14 +398,14 @@
   "minutes": 3,
   "header": "AMRAP in 3-Min-Blöcken",
   "lines_lb": [
-   "0–3 min: 10 Overhead Squats (95/65 lb) + 10 Chest-to-Bar Pull-ups",
-   "3–6 min: 12 OHS + 12 C2B",
-   "6–9 min: 14 + 14, usw. (+2 Reps pro Block)"
+   "0–3 min: 2 Runden à 10 Overhead Squats (95/65 lb) + 10 Chest-to-Bar Pull-ups",
+   "3–6 min: 2 Runden à 12 OHS + 12 C2B",
+   "6–9 min: 2 Runden à 14 + 14, usw. (+2 Reps alle 3 min, so lange wie möglich)"
   ],
   "lines_kg": [
-   "0–3 min: 10 Overhead Squats (43/29 kg) + 10 Chest-to-Bar Pull-ups",
-   "3–6 min: 12 OHS + 12 C2B",
-   "6–9 min: 14 + 14, usw. (+2 Reps pro Block)"
+   "0–3 min: 2 Runden à 10 Overhead Squats (43/29 kg) + 10 Chest-to-Bar Pull-ups",
+   "3–6 min: 2 Runden à 12 OHS + 12 C2B",
+   "6–9 min: 2 Runden à 14 + 14, usw. (+2 Reps alle 3 min, so lange wie möglich)"
   ],
   "header_kg": "AMRAP in 3-Min-Blöcken",
   "repeatOf": null,
@@ -422,11 +422,11 @@
   "minutes": 8,
   "header": "AMRAP 8 min",
   "lines_lb": [
-   "Deadlifts 10 (135/95), 15 (185/135), 20 (225/155), 25 (275/185), 30 (315/205), 35 (365/225 lb)",
+   "Deadlifts 10 (135/95 lb), 15 (185/135 lb), 20 (225/155 lb), 25 (275/185 lb), 30 (315/205 lb), 35 (365/225 lb)",
    "dazwischen jeweils 15 Box Jumps (24/20 in)"
   ],
   "lines_kg": [
-   "Deadlifts 10 (135/95), 15 (185/135), 20 (225/155), 25 (275/185), 30 (315/205), 35 (166/102 kg)",
+   "Deadlifts 10 (61/43 kg), 15 (84/61 kg), 20 (102/70 kg), 25 (125/84 kg), 30 (143/93 kg), 35 (166/102 kg)",
    "dazwischen jeweils 15 Box Jumps (60/50 cm)"
   ],
   "header_kg": "AMRAP 8 min",
@@ -538,10 +538,12 @@
   "minutes": 3,
   "header": "AMRAP in 3-Min-Blöcken",
   "lines_lb": [
-   "Overhead Squats (95/65 lb) + Chest-to-Bar Pull-ups, Reps steigen alle 3 min"
+   "0–3 min: 2 Runden à 10 Overhead Squats (95/65 lb) + 10 Chest-to-Bar Pull-ups",
+   "3–6 min: 2 Runden à 12 + 12, 6–9 min: 2 Runden à 14 + 14, usw. (+2 Reps alle 3 min)"
   ],
   "lines_kg": [
-   "Overhead Squats (43/29 kg) + Chest-to-Bar Pull-ups, Reps steigen alle 3 min"
+   "0–3 min: 2 Runden à 10 Overhead Squats (43/29 kg) + 10 Chest-to-Bar Pull-ups",
+   "3–6 min: 2 Runden à 12 + 12, 6–9 min: 2 Runden à 14 + 14, usw. (+2 Reps alle 3 min)"
   ],
   "header_kg": "AMRAP in 3-Min-Blöcken",
   "repeatOf": "14.2",
@@ -583,12 +585,12 @@
   "minutes": 8,
   "header": "AMRAP 8 min",
   "lines_lb": [
-   "3-6-9-12… Handstand Push-ups",
-   "3-6-9-12… Cleans (185/125 lb)"
+   "3-6-9-12-15-18-21… Handstand Push-ups (+3 pro Runde)",
+   "3-3-3-6-6-6-9… Cleans (185/125 lb) (+3 alle 3 Runden)"
   ],
   "lines_kg": [
-   "3-6-9-12… Handstand Push-ups",
-   "3-6-9-12… Cleans (84/57 kg)"
+   "3-6-9-12-15-18-21… Handstand Push-ups (+3 pro Runde)",
+   "3-3-3-6-6-6-9… Cleans (84/57 kg) (+3 alle 3 Runden)"
   ],
   "header_kg": "AMRAP 8 min",
   "repeatOf": null,
@@ -630,15 +632,13 @@
    "25-ft Overhead Walking Lunge (95/65 lb)",
    "8 Bar-facing Burpees",
    "25-ft Overhead Walking Lunge",
-   "8 Chest-to-Bar Pull-ups",
-   "(je 2 Runden Burpees, dann 2 Runden C2B)"
+   "8 Chest-to-Bar Pull-ups"
   ],
   "lines_kg": [
    "7.6-m Overhead Walking Lunge (43/29 kg)",
    "8 Bar-facing Burpees",
    "7.6-m Overhead Walking Lunge",
-   "8 Chest-to-Bar Pull-ups",
-   "(je 2 Runden Burpees, dann 2 Runden C2B)"
+   "8 Chest-to-Bar Pull-ups"
   ],
   "header_kg": "AMRAP 20 min",
   "repeatOf": null,
@@ -652,14 +652,14 @@
   "year": 2016,
   "format": "Ladder",
   "minutes": 4,
-  "header": "Start mit 4-Min-Uhr, +4 min bei Abschluss",
+  "header": "Start mit 4-Min-Uhr, +4 min bei Abschluss, bis 20 min",
   "lines_lb": [
-   "25 Toes-to-Bar, 50 Double-unders, Squat Cleans: 15 (135/85), 13 (185/115), 11 (225/145), 9 (225/145), 7 (225/145 lb)"
+   "Je Runde 25 Toes-to-Bar, 50 Double-unders, dann Squat Cleans: 15 (135/85 lb), 13 (185/115 lb), 11 (225/145 lb), 9 (275/175 lb), 7 (315/205 lb)"
   ],
   "lines_kg": [
-   "25 Toes-to-Bar, 50 Double-unders, Squat Cleans: 15 (135/85), 13 (185/115), 11 (225/145), 9 (225/145), 7 (102/66 kg)"
+   "Je Runde 25 Toes-to-Bar, 50 Double-unders, dann Squat Cleans: 15 (61/39 kg), 13 (84/52 kg), 11 (102/66 kg), 9 (125/79 kg), 7 (143/93 kg)"
   ],
-  "header_kg": "Start mit 4-Min-Uhr, +4 min bei Abschluss",
+  "header_kg": "Start mit 4-Min-Uhr, +4 min bei Abschluss, bis 20 min",
   "repeatOf": null,
   "unverified": false,
   "equipment": [
@@ -743,8 +743,8 @@
   "id": "17.1",
   "year": 2017,
   "format": "For Time",
-  "minutes": null,
-  "header": "For time",
+  "minutes": 20,
+  "header": "For time, 20 min Cap",
   "lines_lb": [
    "10-20-30-40-50 Dumbbell Snatches (50/35 lb)",
    "je Satz 15 Burpee Box Jump-overs (24/20 in)"
@@ -753,7 +753,7 @@
    "10-20-30-40-50 Dumbbell Snatches (22.5/15 kg)",
    "je Satz 15 Burpee Box Jump-overs (60/50 cm)"
   ],
-  "header_kg": "For time",
+  "header_kg": "For time, 20 min Cap",
   "repeatOf": null,
   "unverified": false,
   "equipment": [
@@ -995,7 +995,7 @@
    "3-6-9-12… Chest-to-Bar Pull-ups"
   ],
   "header_kg": "AMRAP 7 min",
-  "repeatOf": null,
+  "repeatOf": "11.6",
   "unverified": false,
   "equipment": [
    "Barbell",
@@ -1029,15 +1029,17 @@
   "year": 2019,
   "format": "Ladder",
   "minutes": 8,
-  "header": "Start mit 8-Min-Uhr, +4 min bei Abschluss",
+  "header": "Start mit 8-Min-Uhr, +4 min bei Abschluss, bis 20 min",
   "lines_lb": [
-   "25 Toes-to-Bar, 50 Double-unders, Squat Cleans: 15 (135/85), 13 (185/115), 11 (225/145), 9 (225/145), 7 (225/145 lb) …"
+   "Je Runde 25 Toes-to-Bar, 50 Double-unders, dann Squat Cleans: 15 (135/85 lb), 13 (185/115 lb), 11 (225/145 lb), 9 (275/175 lb), 7 (315/205 lb)",
+   "Die ersten 2 Runden in 8 min, danach +4 min pro abgeschlossener Runde"
   ],
   "lines_kg": [
-   "25 Toes-to-Bar, 50 Double-unders, Squat Cleans: 15 (135/85), 13 (185/115), 11 (225/145), 9 (225/145), 7 (102/66 kg) …"
+   "Je Runde 25 Toes-to-Bar, 50 Double-unders, dann Squat Cleans: 15 (61/39 kg), 13 (84/52 kg), 11 (102/66 kg), 9 (125/79 kg), 7 (143/93 kg)",
+   "Die ersten 2 Runden in 8 min, danach +4 min pro abgeschlossener Runde"
   ],
-  "header_kg": "Start mit 8-Min-Uhr, +4 min bei Abschluss",
-  "repeatOf": null,
+  "header_kg": "Start mit 8-Min-Uhr, +4 min bei Abschluss, bis 20 min",
+  "repeatOf": "16.2",
   "unverified": false,
   "equipment": [
    "Barbell",
@@ -1190,17 +1192,27 @@
   "id": "20.4",
   "year": 2020,
   "format": "For Time",
-  "minutes": null,
-  "header": "For time, Box Jumps und Clean & Jerks mit steigendem Gewicht",
+  "minutes": 20,
+  "header": "For time, 20 min Cap",
   "lines_lb": [
-   "30 Box Jumps, 15 Clean & Jerks (95/65 lb), 30 Box Jumps, 15 C&J (135/85 lb), 30 Box Jumps, … (weiterer Verlauf nicht verifiziert)"
+   "30 Box Jumps (24/20 in), 15 Clean & Jerks (95/65 lb)",
+   "30 Box Jumps, 15 Clean & Jerks (135/85 lb)",
+   "30 Box Jumps, 10 Clean & Jerks (185/115 lb)",
+   "30 Single-leg Squats, 10 Clean & Jerks (225/145 lb)",
+   "30 Single-leg Squats, 5 Clean & Jerks (275/175 lb)",
+   "30 Single-leg Squats, 5 Clean & Jerks (315/205 lb)"
   ],
   "lines_kg": [
-   "30 Box Jumps, 15 Clean & Jerks (43/29 kg), 30 Box Jumps, 15 C&J (61/39 kg), 30 Box Jumps, … (weiterer Verlauf nicht verifiziert)"
+   "30 Box Jumps (60/50 cm), 15 Clean & Jerks (43/29 kg)",
+   "30 Box Jumps, 15 Clean & Jerks (61/39 kg)",
+   "30 Box Jumps, 10 Clean & Jerks (84/52 kg)",
+   "30 Single-leg Squats, 10 Clean & Jerks (102/66 kg)",
+   "30 Single-leg Squats, 5 Clean & Jerks (125/79 kg)",
+   "30 Single-leg Squats, 5 Clean & Jerks (143/93 kg)"
   ],
-  "header_kg": "For time, Box Jumps und Clean & Jerks mit steigendem Gewicht",
+  "header_kg": "For time, 20 min Cap",
   "repeatOf": null,
-  "unverified": true,
+  "unverified": false,
   "equipment": [
    "Barbell",
    "Box"
@@ -1257,8 +1269,8 @@
   "id": "21.2",
   "year": 2021,
   "format": "For Time",
-  "minutes": null,
-  "header": "For time",
+  "minutes": 20,
+  "header": "For time, 20 min Cap",
   "lines_lb": [
    "10-20-30-40-50 Dumbbell Snatches (50/35 lb)",
    "je Satz 15 Burpee Box Jump-overs (24/20 in)"
@@ -1267,9 +1279,9 @@
    "10-20-30-40-50 Dumbbell Snatches (22.5/15 kg)",
    "je Satz 15 Burpee Box Jump-overs (60/50 cm)"
   ],
-  "header_kg": "For time",
+  "header_kg": "For time, 20 min Cap",
   "repeatOf": "17.1",
-  "unverified": true,
+  "unverified": false,
   "equipment": [
    "Dumbbell",
    "Box"
@@ -1487,17 +1499,18 @@
   "minutes": 15,
   "header": "For time, 15 min Cap",
   "lines_lb": [
-   "Dumbbell Snatches (Arm 1, dann Arm 2) abwechselnd mit Lateral Burpees über die Hantel",
-   "Rep-Schema absteigend (21-15-9); DB 50/35 lb"
+   "21-15-9 Dumbbell Snatches (50/35 lb), je Runde: Arm 1, dann Lateral Burpees über die Hantel, dann Arm 2, dann Lateral Burpees",
+   "Also 21 Snatches Arm 1, 21 Burpees, 21 Snatches Arm 2, 21 Burpees, dann dasselbe mit 15 und 9"
   ],
   "lines_kg": [
-   "Dumbbell Snatches (Arm 1, dann Arm 2) abwechselnd mit Lateral Burpees über die Hantel",
-   "Rep-Schema absteigend (21-15-9); DB 22.5/15 kg"
+   "21-15-9 Dumbbell Snatches (22.5/15 kg), je Runde: Arm 1, dann Lateral Burpees über die Hantel, dann Arm 2, dann Lateral Burpees",
+   "Also 21 Snatches Arm 1, 21 Burpees, 21 Snatches Arm 2, 21 Burpees, dann dasselbe mit 15 und 9"
   ],
   "header_kg": "For time, 15 min Cap",
   "repeatOf": null,
-  "unverified": true,
+  "unverified": false,
   "equipment": [
+   "Barbell",
    "Dumbbell"
   ]
  },
@@ -1509,13 +1522,13 @@
   "header": "AMRAP 20 min",
   "lines_lb": [
    "300-m Row",
-   "10 Deadlifts (135/95 lb)",
-   "50 Single-unders"
+   "10 Deadlifts (185/125 lb)",
+   "50 Double-unders"
   ],
   "lines_kg": [
    "300-m Row",
-   "10 Deadlifts (61/43 kg)",
-   "50 Single-unders"
+   "10 Deadlifts (84/57 kg)",
+   "50 Double-unders"
   ],
   "header_kg": "AMRAP 20 min",
   "repeatOf": null,
@@ -1609,18 +1622,22 @@
   "minutes": 20,
   "header": "For time, 20 min Cap",
   "lines_lb": [
-   "Wall Walks (je 5 zwischen den Blöcken), 50 Cal Row, 25 Deadlifts, 25 Cleans, 25 Snatches",
-   "Gewichte (laut einer Quelle): Männer 225/135/95 lb, Frauen 155/85/65 lb",
-   "Genaue Reihenfolge und Gewichte bitte offiziell prüfen"
+   "5 Wall Walks, 50 Cal Row",
+   "5 Wall Walks, 25 Deadlifts (225/155 lb)",
+   "5 Wall Walks, 25 Cleans (135/85 lb)",
+   "5 Wall Walks, 25 Snatches (95/65 lb)",
+   "5 Wall Walks, 50 Cal Row"
   ],
   "lines_kg": [
-   "Wall Walks (je 5 zwischen den Blöcken), 50 Cal Row, 25 Deadlifts, 25 Cleans, 25 Snatches",
-   "Gewichte (laut einer Quelle): Männer 102/61/43 kg, Frauen 70/39/29 kg",
-   "Genaue Reihenfolge und Gewichte bitte offiziell prüfen"
+   "5 Wall Walks, 50 Cal Row",
+   "5 Wall Walks, 25 Deadlifts (102/70 kg)",
+   "5 Wall Walks, 25 Cleans (61/39 kg)",
+   "5 Wall Walks, 25 Snatches (43/29 kg)",
+   "5 Wall Walks, 50 Cal Row"
   ],
   "header_kg": "For time, 20 min Cap",
   "repeatOf": null,
-  "unverified": true,
+  "unverified": false,
   "equipment": [
    "Barbell",
    "Rower",

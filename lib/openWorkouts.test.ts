@@ -10,7 +10,7 @@ describe('openWorkouts data', () => {
     assert.equal(OPEN_WORKOUTS.length, 73);
     assert.equal(OPEN_YEARS.length, 16);
     assert.deepEqual([OPEN_YEARS[OPEN_YEARS.length - 1], OPEN_YEARS[0]], [2011, 2026]);
-    assert.deepEqual(openStats(), { first: 2011, last: 2026, seasons: 16, workouts: 73, repeats: 10 });
+    assert.deepEqual(openStats(), { first: 2011, last: 2026, seasons: 16, workouts: 73, repeats: 12 });
   });
 
   it('has unique ids, and every repeat points to an earlier existing workout', () => {
@@ -23,8 +23,18 @@ describe('openWorkouts data', () => {
     }
   });
 
-  it('marks exactly the four partly confirmed workouts', () => {
-    assert.deepEqual(OPEN_WORKOUTS.filter((w) => w.unverified).map((w) => w.id).sort(compareOpenIds), ['20.4', '21.2', '24.1', '25.3']);
+  it('has no unconfirmed workouts after the check of 22.12.2026', () => {
+    assert.deepEqual(OPEN_WORKOUTS.filter((w) => w.unverified).map((w) => w.id), []);
+  });
+
+  it('carries the corrected Rx details', () => {
+    assert.ok(openById('24.2')!.lines_lb.includes('10 Deadlifts (185/125 lb)'));
+    assert.ok(openById('24.2')!.lines_lb.includes('50 Double-unders'));
+    assert.match(openById('16.2')!.lines_lb[0], /9 \(275\/175 lb\), 7 \(315\/205 lb\)/);
+    assert.equal(openById('19.2')!.repeatOf, '16.2');
+    assert.equal(openById('18.5')!.repeatOf, '11.6');
+    assert.equal(openById('21.2')!.repeatOf, '17.1');
+    assert.equal(openById('20.4')!.lines_lb.length, 6);
   });
 
   it('counts per year match the source', () => {
@@ -81,11 +91,11 @@ describe('openToNotation', () => {
       '10 Muscle-ups',
     ].join('\n'));
     const t = openToNotation(openById('24.2')!, 'lb').split('\n');
-    assert.deepEqual(t, ['# Open 24.2 | 20 | AMRAP', '- 300-m Row', '10 Deadlifts @ 135/95 lb', '50 Single-unders']);
+    assert.deepEqual(t, ['# Open 24.2 | 20 | AMRAP', '- 300-m Row', '10 Deadlifts @ 185/125 lb', '50 Double-unders']);
   });
 
   it('keeps informative headers and flags unverified workouts', () => {
-    const t = openToNotation(openById('25.3')!).split('\n');
+    const t = openToNotation({ ...openById('25.3')!, unverified: true }).split('\n');
     assert.equal(t[0], '# Open 25.3 | 20 | For Time');
     assert.equal(t[t.length - 1], '! Check official standards: games.crossfit.com/workouts/open');
     const ladder = openToNotation(openById('23.3')!).split('\n');
