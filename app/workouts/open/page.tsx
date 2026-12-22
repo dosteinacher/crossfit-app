@@ -165,6 +165,9 @@ function OpenLibrary() {
             ← Workouts
           </Link>
           <span aria-current="page" className="inline-flex min-h-11 items-center rounded-sm bg-ink px-4 text-sm font-bold text-lime">★ CrossFit Open</span>
+          <Link href="/workouts/heroes" className="inline-flex min-h-11 items-center rounded-sm border border-ink bg-paper px-4 text-sm font-bold text-ink hover:bg-ink hover:text-lime">
+            ★ Hero WODs
+          </Link>
         </nav>
 
         {/* Years: one scrolling row on phones, wrapped on larger screens */}

@@ -165,6 +165,9 @@ export default function WorkoutsPage() {
               <Link href="/workouts/open" className="inline-flex min-h-11 items-center rounded-sm border border-ink bg-paper px-4 text-sm font-bold text-ink hover:bg-ink hover:text-lime">
                 ★ CrossFit Open
               </Link>
+              <Link href="/workouts/heroes" className="inline-flex min-h-11 items-center rounded-sm border border-ink bg-paper px-4 text-sm font-bold text-ink hover:bg-ink hover:text-lime">
+                ★ Hero WODs
+              </Link>
             </div>
             {filter === 'past' && (
               <select
