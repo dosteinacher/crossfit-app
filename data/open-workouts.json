@@ -1,0 +1,1713 @@
+[
+ {
+  "id": "11.1",
+  "year": 2011,
+  "format": "AMRAP",
+  "minutes": 10,
+  "header": "AMRAP 10 min",
+  "lines_lb": [
+   "30 Double-unders",
+   "15 Power Snatches (75/55 lb)"
+  ],
+  "lines_kg": [
+   "30 Double-unders",
+   "15 Power Snatches (34/25 kg)"
+  ],
+  "header_kg": "AMRAP 10 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rope"
+  ]
+ },
+ {
+  "id": "11.2",
+  "year": 2011,
+  "format": "AMRAP",
+  "minutes": 15,
+  "header": "AMRAP 15 min",
+  "lines_lb": [
+   "9 Deadlifts (155/100 lb)",
+   "12 Push-ups",
+   "15 Box Jumps (24/20 in)"
+  ],
+  "lines_kg": [
+   "9 Deadlifts (70/45 kg)",
+   "12 Push-ups",
+   "15 Box Jumps (60/50 cm)"
+  ],
+  "header_kg": "AMRAP 15 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Box"
+  ]
+ },
+ {
+  "id": "11.3",
+  "year": 2011,
+  "format": "AMRAP",
+  "minutes": 5,
+  "header": "AMRAP 5 min",
+  "lines_lb": [
+   "Squat Clean & Jerk (165/110 lb)"
+  ],
+  "lines_kg": [
+   "Squat Clean & Jerk (75/50 kg)"
+  ],
+  "header_kg": "AMRAP 5 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "11.4",
+  "year": 2011,
+  "format": "AMRAP",
+  "minutes": 10,
+  "header": "AMRAP 10 min",
+  "lines_lb": [
+   "60 Bar-facing Burpees",
+   "30 Overhead Squats (120/90 lb)",
+   "10 Muscle-ups"
+  ],
+  "lines_kg": [
+   "60 Bar-facing Burpees",
+   "30 Overhead Squats (54/41 kg)",
+   "10 Muscle-ups"
+  ],
+  "header_kg": "AMRAP 10 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "11.5",
+  "year": 2011,
+  "format": "AMRAP",
+  "minutes": 20,
+  "header": "AMRAP 20 min",
+  "lines_lb": [
+   "5 Power Cleans (145/100 lb)",
+   "10 Toes-to-Bar",
+   "15 Wall Balls (20/14 lb)"
+  ],
+  "lines_kg": [
+   "5 Power Cleans (66/45 kg)",
+   "10 Toes-to-Bar",
+   "15 Wall Balls (9/6 kg)"
+  ],
+  "header_kg": "AMRAP 20 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Wall Ball",
+   "Rig"
+  ]
+ },
+ {
+  "id": "11.6",
+  "year": 2011,
+  "format": "AMRAP",
+  "minutes": 7,
+  "header": "AMRAP 7 min",
+  "lines_lb": [
+   "3-6-9-12-15-18-21… Thrusters (100/65 lb)",
+   "3-6-9-12-15-18-21… Chest-to-Bar Pull-ups",
+   "(je Runde +3 Reps)"
+  ],
+  "lines_kg": [
+   "3-6-9-12-15-18-21… Thrusters (45/29 kg)",
+   "3-6-9-12-15-18-21… Chest-to-Bar Pull-ups",
+   "(je Runde +3 Reps)"
+  ],
+  "header_kg": "AMRAP 7 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "12.1",
+  "year": 2012,
+  "format": "AMRAP",
+  "minutes": 7,
+  "header": "AMRAP 7 min",
+  "lines_lb": [
+   "Burpees"
+  ],
+  "lines_kg": [
+   "Burpees"
+  ],
+  "header_kg": "AMRAP 7 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": []
+ },
+ {
+  "id": "12.2",
+  "year": 2012,
+  "format": "AMRAP",
+  "minutes": 10,
+  "header": "AMRAP 10 min",
+  "lines_lb": [
+   "30 Snatches (75/45 lb)",
+   "30 Snatches (135/75 lb)",
+   "30 Snatches (165/100 lb)",
+   "Max Snatches (210/120 lb)"
+  ],
+  "lines_kg": [
+   "30 Snatches (34/20 kg)",
+   "30 Snatches (61/34 kg)",
+   "30 Snatches (75/45 kg)",
+   "Max Snatches (95/54 kg)"
+  ],
+  "header_kg": "AMRAP 10 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "12.3",
+  "year": 2012,
+  "format": "AMRAP",
+  "minutes": 18,
+  "header": "AMRAP 18 min",
+  "lines_lb": [
+   "15 Box Jumps (24/20 in)",
+   "12 Push Press (115/75 lb)",
+   "9 Toes-to-Bar"
+  ],
+  "lines_kg": [
+   "15 Box Jumps (60/50 cm)",
+   "12 Push Press (52/34 kg)",
+   "9 Toes-to-Bar"
+  ],
+  "header_kg": "AMRAP 18 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Box",
+   "Rig"
+  ]
+ },
+ {
+  "id": "12.4",
+  "year": 2012,
+  "format": "AMRAP",
+  "minutes": 12,
+  "header": "AMRAP 12 min",
+  "lines_lb": [
+   "150 Wall Balls (20/14 lb)",
+   "90 Double-unders",
+   "30 Muscle-ups"
+  ],
+  "lines_kg": [
+   "150 Wall Balls (9/6 kg)",
+   "90 Double-unders",
+   "30 Muscle-ups"
+  ],
+  "header_kg": "AMRAP 12 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Wall Ball",
+   "Rope",
+   "Rig"
+  ]
+ },
+ {
+  "id": "12.5",
+  "year": 2012,
+  "format": "AMRAP",
+  "minutes": 7,
+  "header": "AMRAP 7 min",
+  "lines_lb": [
+   "3-6-9-12… Thrusters (100/65 lb) und Chest-to-Bar Pull-ups"
+  ],
+  "lines_kg": [
+   "3-6-9-12… Thrusters (45/29 kg) und Chest-to-Bar Pull-ups"
+  ],
+  "header_kg": "AMRAP 7 min",
+  "repeatOf": "11.6",
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "13.1",
+  "year": 2013,
+  "format": "AMRAP",
+  "minutes": 17,
+  "header": "AMRAP 17 min",
+  "lines_lb": [
+   "40 Burpees, 30 Snatches (75/45 lb)",
+   "30 Burpees, 30 Snatches (135/75 lb)",
+   "20 Burpees, 30 Snatches (165/100 lb)",
+   "10 Burpees, Max Snatches (210/120 lb)"
+  ],
+  "lines_kg": [
+   "40 Burpees, 30 Snatches (34/20 kg)",
+   "30 Burpees, 30 Snatches (61/34 kg)",
+   "20 Burpees, 30 Snatches (75/45 kg)",
+   "10 Burpees, Max Snatches (95/54 kg)"
+  ],
+  "header_kg": "AMRAP 17 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "13.2",
+  "year": 2013,
+  "format": "AMRAP",
+  "minutes": 10,
+  "header": "AMRAP 10 min",
+  "lines_lb": [
+   "5 Shoulder-to-Overhead (115/75 lb)",
+   "10 Deadlifts (115/75 lb)",
+   "15 Box Jumps (24/20 in)"
+  ],
+  "lines_kg": [
+   "5 Shoulder-to-Overhead (52/34 kg)",
+   "10 Deadlifts (52/34 kg)",
+   "15 Box Jumps (60/50 cm)"
+  ],
+  "header_kg": "AMRAP 10 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Box"
+  ]
+ },
+ {
+  "id": "13.3",
+  "year": 2013,
+  "format": "AMRAP",
+  "minutes": 12,
+  "header": "AMRAP 12 min",
+  "lines_lb": [
+   "150 Wall Balls (20/14 lb)",
+   "90 Double-unders",
+   "30 Muscle-ups"
+  ],
+  "lines_kg": [
+   "150 Wall Balls (9/6 kg)",
+   "90 Double-unders",
+   "30 Muscle-ups"
+  ],
+  "header_kg": "AMRAP 12 min",
+  "repeatOf": "12.4",
+  "unverified": false,
+  "equipment": [
+   "Wall Ball",
+   "Rope",
+   "Rig"
+  ]
+ },
+ {
+  "id": "13.4",
+  "year": 2013,
+  "format": "AMRAP",
+  "minutes": 7,
+  "header": "AMRAP 7 min",
+  "lines_lb": [
+   "3-6-9-12… Clean & Jerks (135/95 lb)",
+   "3-6-9-12… Toes-to-Bar"
+  ],
+  "lines_kg": [
+   "3-6-9-12… Clean & Jerks (61/43 kg)",
+   "3-6-9-12… Toes-to-Bar"
+  ],
+  "header_kg": "AMRAP 7 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "13.5",
+  "year": 2013,
+  "format": "AMRAP",
+  "minutes": 4,
+  "header": "AMRAP 4 min (verlängerbar)",
+  "lines_lb": [
+   "15 Thrusters (100/65 lb)",
+   "15 Chest-to-Bar Pull-ups",
+   "Nach 3 Runden in < 4 min: auf 8 min verlängern; nach 6 Runden in < 8 min: auf 12 min usw."
+  ],
+  "lines_kg": [
+   "15 Thrusters (45/29 kg)",
+   "15 Chest-to-Bar Pull-ups",
+   "Nach 3 Runden in < 4 min: auf 8 min verlängern; nach 6 Runden in < 8 min: auf 12 min usw."
+  ],
+  "header_kg": "AMRAP 4 min (verlängerbar)",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "14.1",
+  "year": 2014,
+  "format": "AMRAP",
+  "minutes": 10,
+  "header": "AMRAP 10 min",
+  "lines_lb": [
+   "30 Double-unders",
+   "15 Power Snatches (75/55 lb)"
+  ],
+  "lines_kg": [
+   "30 Double-unders",
+   "15 Power Snatches (34/25 kg)"
+  ],
+  "header_kg": "AMRAP 10 min",
+  "repeatOf": "11.1",
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rope"
+  ]
+ },
+ {
+  "id": "14.2",
+  "year": 2014,
+  "format": "AMRAP",
+  "minutes": 3,
+  "header": "AMRAP in 3-Min-Blöcken",
+  "lines_lb": [
+   "0–3 min: 10 Overhead Squats (95/65 lb) + 10 Chest-to-Bar Pull-ups",
+   "3–6 min: 12 OHS + 12 C2B",
+   "6–9 min: 14 + 14, usw. (+2 Reps pro Block)"
+  ],
+  "lines_kg": [
+   "0–3 min: 10 Overhead Squats (43/29 kg) + 10 Chest-to-Bar Pull-ups",
+   "3–6 min: 12 OHS + 12 C2B",
+   "6–9 min: 14 + 14, usw. (+2 Reps pro Block)"
+  ],
+  "header_kg": "AMRAP in 3-Min-Blöcken",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "14.3",
+  "year": 2014,
+  "format": "AMRAP",
+  "minutes": 8,
+  "header": "AMRAP 8 min",
+  "lines_lb": [
+   "Deadlifts 10 (135/95), 15 (185/135), 20 (225/155), 25 (275/185), 30 (315/205), 35 (365/225 lb)",
+   "dazwischen jeweils 15 Box Jumps (24/20 in)"
+  ],
+  "lines_kg": [
+   "Deadlifts 10 (135/95), 15 (185/135), 20 (225/155), 25 (275/185), 30 (315/205), 35 (166/102 kg)",
+   "dazwischen jeweils 15 Box Jumps (60/50 cm)"
+  ],
+  "header_kg": "AMRAP 8 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Box"
+  ]
+ },
+ {
+  "id": "14.4",
+  "year": 2014,
+  "format": "AMRAP",
+  "minutes": 14,
+  "header": "AMRAP 14 min",
+  "lines_lb": [
+   "60 Cal Row",
+   "50 Toes-to-Bar",
+   "40 Wall Balls (20/14 lb)",
+   "30 Cleans (135/95 lb)",
+   "20 Muscle-ups"
+  ],
+  "lines_kg": [
+   "60 Cal Row",
+   "50 Toes-to-Bar",
+   "40 Wall Balls (9/6 kg)",
+   "30 Cleans (61/43 kg)",
+   "20 Muscle-ups"
+  ],
+  "header_kg": "AMRAP 14 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rower",
+   "Wall Ball",
+   "Rig"
+  ]
+ },
+ {
+  "id": "14.5",
+  "year": 2014,
+  "format": "For Time",
+  "minutes": null,
+  "header": "For time",
+  "lines_lb": [
+   "21-18-15-12-9-6-3 Thrusters (95/65 lb)",
+   "21-18-15-12-9-6-3 Bar-facing Burpees"
+  ],
+  "lines_kg": [
+   "21-18-15-12-9-6-3 Thrusters (43/29 kg)",
+   "21-18-15-12-9-6-3 Bar-facing Burpees"
+  ],
+  "header_kg": "For time",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "15.1",
+  "year": 2015,
+  "format": "AMRAP",
+  "minutes": 9,
+  "header": "AMRAP 9 min",
+  "lines_lb": [
+   "15 Toes-to-Bar",
+   "10 Deadlifts (115/75 lb)",
+   "5 Snatches (115/75 lb)"
+  ],
+  "lines_kg": [
+   "15 Toes-to-Bar",
+   "10 Deadlifts (52/34 kg)",
+   "5 Snatches (52/34 kg)"
+  ],
+  "header_kg": "AMRAP 9 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "15.1a",
+  "year": 2015,
+  "format": "For Load",
+  "minutes": 6,
+  "header": "6 min",
+  "lines_lb": [
+   "1RM Clean & Jerk"
+  ],
+  "lines_kg": [
+   "1RM Clean & Jerk"
+  ],
+  "header_kg": "6 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "15.2",
+  "year": 2015,
+  "format": "AMRAP",
+  "minutes": 3,
+  "header": "AMRAP in 3-Min-Blöcken",
+  "lines_lb": [
+   "Overhead Squats (95/65 lb) + Chest-to-Bar Pull-ups, Reps steigen alle 3 min"
+  ],
+  "lines_kg": [
+   "Overhead Squats (43/29 kg) + Chest-to-Bar Pull-ups, Reps steigen alle 3 min"
+  ],
+  "header_kg": "AMRAP in 3-Min-Blöcken",
+  "repeatOf": "14.2",
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "15.3",
+  "year": 2015,
+  "format": "AMRAP",
+  "minutes": 14,
+  "header": "AMRAP 14 min",
+  "lines_lb": [
+   "7 Muscle-ups",
+   "50 Wall Balls (20/14 lb)",
+   "100 Double-unders"
+  ],
+  "lines_kg": [
+   "7 Muscle-ups",
+   "50 Wall Balls (9/6 kg)",
+   "100 Double-unders"
+  ],
+  "header_kg": "AMRAP 14 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Wall Ball",
+   "Rope",
+   "Rig"
+  ]
+ },
+ {
+  "id": "15.4",
+  "year": 2015,
+  "format": "AMRAP",
+  "minutes": 8,
+  "header": "AMRAP 8 min",
+  "lines_lb": [
+   "3-6-9-12… Handstand Push-ups",
+   "3-6-9-12… Cleans (185/125 lb)"
+  ],
+  "lines_kg": [
+   "3-6-9-12… Handstand Push-ups",
+   "3-6-9-12… Cleans (84/57 kg)"
+  ],
+  "header_kg": "AMRAP 8 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Handstand"
+  ]
+ },
+ {
+  "id": "15.5",
+  "year": 2015,
+  "format": "For Time",
+  "minutes": null,
+  "header": "For time",
+  "lines_lb": [
+   "27-21-15-9 Cal Row",
+   "27-21-15-9 Thrusters (95/65 lb)"
+  ],
+  "lines_kg": [
+   "27-21-15-9 Cal Row",
+   "27-21-15-9 Thrusters (43/29 kg)"
+  ],
+  "header_kg": "For time",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rower"
+  ]
+ },
+ {
+  "id": "16.1",
+  "year": 2016,
+  "format": "AMRAP",
+  "minutes": 20,
+  "header": "AMRAP 20 min",
+  "lines_lb": [
+   "25-ft Overhead Walking Lunge (95/65 lb)",
+   "8 Bar-facing Burpees",
+   "25-ft Overhead Walking Lunge",
+   "8 Chest-to-Bar Pull-ups",
+   "(je 2 Runden Burpees, dann 2 Runden C2B)"
+  ],
+  "lines_kg": [
+   "7.6-m Overhead Walking Lunge (43/29 kg)",
+   "8 Bar-facing Burpees",
+   "7.6-m Overhead Walking Lunge",
+   "8 Chest-to-Bar Pull-ups",
+   "(je 2 Runden Burpees, dann 2 Runden C2B)"
+  ],
+  "header_kg": "AMRAP 20 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Rig"
+  ]
+ },
+ {
+  "id": "16.2",
+  "year": 2016,
+  "format": "Ladder",
+  "minutes": 4,
+  "header": "Start mit 4-Min-Uhr, +4 min bei Abschluss",
+  "lines_lb": [
+   "25 Toes-to-Bar, 50 Double-unders, Squat Cleans: 15 (135/85), 13 (185/115), 11 (225/145), 9 (225/145), 7 (225/145 lb)"
+  ],
+  "lines_kg": [
+   "25 Toes-to-Bar, 50 Double-unders, Squat Cleans: 15 (135/85), 13 (185/115), 11 (225/145), 9 (225/145), 7 (102/66 kg)"
+  ],
+  "header_kg": "Start mit 4-Min-Uhr, +4 min bei Abschluss",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rope",
+   "Rig"
+  ]
+ },
+ {
+  "id": "16.3",
+  "year": 2016,
+  "format": "AMRAP",
+  "minutes": 7,
+  "header": "AMRAP 7 min",
+  "lines_lb": [
+   "10 Power Snatches (75/55 lb)",
+   "3 Bar Muscle-ups"
+  ],
+  "lines_kg": [
+   "10 Power Snatches (34/25 kg)",
+   "3 Bar Muscle-ups"
+  ],
+  "header_kg": "AMRAP 7 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "16.4",
+  "year": 2016,
+  "format": "AMRAP",
+  "minutes": 13,
+  "header": "AMRAP 13 min",
+  "lines_lb": [
+   "55 Deadlifts (225/155 lb)",
+   "55 Wall Balls (20/14 lb, 10-ft Target)",
+   "55 Cal Row",
+   "55 Handstand Push-ups"
+  ],
+  "lines_kg": [
+   "55 Deadlifts (102/70 kg)",
+   "55 Wall Balls (9/6 kg, 3-m Target)",
+   "55 Cal Row",
+   "55 Handstand Push-ups"
+  ],
+  "header_kg": "AMRAP 13 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rower",
+   "Wall Ball",
+   "Handstand"
+  ]
+ },
+ {
+  "id": "16.5",
+  "year": 2016,
+  "format": "For Time",
+  "minutes": null,
+  "header": "For time",
+  "lines_lb": [
+   "21-18-15-12-9-6-3 Thrusters (95/65 lb)",
+   "21-18-15-12-9-6-3 Bar-facing Burpees"
+  ],
+  "lines_kg": [
+   "21-18-15-12-9-6-3 Thrusters (43/29 kg)",
+   "21-18-15-12-9-6-3 Bar-facing Burpees"
+  ],
+  "header_kg": "For time",
+  "repeatOf": "14.5",
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "17.1",
+  "year": 2017,
+  "format": "For Time",
+  "minutes": null,
+  "header": "For time",
+  "lines_lb": [
+   "10-20-30-40-50 Dumbbell Snatches (50/35 lb)",
+   "je Satz 15 Burpee Box Jump-overs (24/20 in)"
+  ],
+  "lines_kg": [
+   "10-20-30-40-50 Dumbbell Snatches (22.5/15 kg)",
+   "je Satz 15 Burpee Box Jump-overs (60/50 cm)"
+  ],
+  "header_kg": "For time",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Dumbbell",
+   "Box"
+  ]
+ },
+ {
+  "id": "17.2",
+  "year": 2017,
+  "format": "AMRAP",
+  "minutes": 12,
+  "header": "AMRAP 12 min",
+  "lines_lb": [
+   "2 Runden: 50-ft DB Walking Lunge (50/35 lb), 16 Toes-to-Bar, 8 DB Power Cleans (50/35 lb)",
+   "2 Runden: 50-ft DB Walking Lunge, 16 Bar Muscle-ups, 8 DB Power Cleans"
+  ],
+  "lines_kg": [
+   "2 Runden: 15-m DB Walking Lunge (22.5/15 kg), 16 Toes-to-Bar, 8 DB Power Cleans (22.5/15 kg)",
+   "2 Runden: 15-m DB Walking Lunge, 16 Bar Muscle-ups, 8 DB Power Cleans"
+  ],
+  "header_kg": "AMRAP 12 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Dumbbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "17.3",
+  "year": 2017,
+  "format": "For Time",
+  "minutes": 24,
+  "header": "For time, 24 min Cap, gestaffelt",
+  "lines_lb": [
+   "3 Runden 6 C2B + 6 Squat Snatches (95/65 lb)",
+   "3 Runden 7 C2B + 5 Squat Snatches (135/95 lb)",
+   "3 Runden 8 C2B + 4 Squat Snatches (185/135 lb)",
+   "3 Runden 9 C2B + 3 Squat Snatches (225/155 lb)",
+   "3 Runden 10 C2B + 2 Squat Snatches (245/175 lb)",
+   "11 C2B + 1 Squat Snatch (265/185 lb)"
+  ],
+  "lines_kg": [
+   "3 Runden 6 C2B + 6 Squat Snatches (43/29 kg)",
+   "3 Runden 7 C2B + 5 Squat Snatches (61/43 kg)",
+   "3 Runden 8 C2B + 4 Squat Snatches (84/61 kg)",
+   "3 Runden 9 C2B + 3 Squat Snatches (102/70 kg)",
+   "3 Runden 10 C2B + 2 Squat Snatches (111/79 kg)",
+   "11 C2B + 1 Squat Snatch (120/84 kg)"
+  ],
+  "header_kg": "For time, 24 min Cap, gestaffelt",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "17.4",
+  "year": 2017,
+  "format": "AMRAP",
+  "minutes": 13,
+  "header": "AMRAP 13 min",
+  "lines_lb": [
+   "55 Deadlifts (225/155 lb), 55 Wall Balls (20/14 lb), 55 Cal Row, 55 Handstand Push-ups"
+  ],
+  "lines_kg": [
+   "55 Deadlifts (102/70 kg), 55 Wall Balls (9/6 kg), 55 Cal Row, 55 Handstand Push-ups"
+  ],
+  "header_kg": "AMRAP 13 min",
+  "repeatOf": "16.4",
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rower",
+   "Wall Ball",
+   "Handstand"
+  ]
+ },
+ {
+  "id": "17.5",
+  "year": 2017,
+  "format": "For Time",
+  "minutes": null,
+  "header": "For time (10 Runden)",
+  "lines_lb": [
+   "9 Thrusters (95/65 lb)",
+   "35 Double-unders"
+  ],
+  "lines_kg": [
+   "9 Thrusters (43/29 kg)",
+   "35 Double-unders"
+  ],
+  "header_kg": "For time (10 Runden)",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rope"
+  ]
+ },
+ {
+  "id": "18.1",
+  "year": 2018,
+  "format": "AMRAP",
+  "minutes": 20,
+  "header": "AMRAP 20 min",
+  "lines_lb": [
+   "8 Toes-to-Bar",
+   "10 DB Hang Clean & Jerks (50/35 lb)",
+   "14/12 Cal Row"
+  ],
+  "lines_kg": [
+   "8 Toes-to-Bar",
+   "10 DB Hang Clean & Jerks (22.5/15 kg)",
+   "14/12 Cal Row"
+  ],
+  "header_kg": "AMRAP 20 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Dumbbell",
+   "Rower",
+   "Rig"
+  ]
+ },
+ {
+  "id": "18.2",
+  "year": 2018,
+  "format": "For Time",
+  "minutes": 12,
+  "header": "For time, 12 min Cap",
+  "lines_lb": [
+   "1-2-3-…-10 Dumbbell Squats (2×50/35 lb)",
+   "1-2-3-…-10 Bar-facing Burpees"
+  ],
+  "lines_kg": [
+   "1-2-3-…-10 Dumbbell Squats (2×22.5/15 kg)",
+   "1-2-3-…-10 Bar-facing Burpees"
+  ],
+  "header_kg": "For time, 12 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Dumbbell"
+  ]
+ },
+ {
+  "id": "18.2a",
+  "year": 2018,
+  "format": "For Load",
+  "minutes": 12,
+  "header": "1RM Clean (anschliessend, im Rest der 12 min)",
+  "lines_lb": [
+   "1RM Clean (anschliessend, im Rest der 12 min)"
+  ],
+  "lines_kg": [
+   "1RM Clean (anschliessend, im Rest der 12 min)"
+  ],
+  "header_kg": "1RM Clean (anschliessend, im Rest der 12 min)",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "18.3",
+  "year": 2018,
+  "format": "For Time",
+  "minutes": 14,
+  "header": "2 Runden for time, 14 min Cap",
+  "lines_lb": [
+   "100 Double-unders",
+   "20 Overhead Squats (115/80 lb)",
+   "100 Double-unders",
+   "12 Ring Muscle-ups",
+   "100 Double-unders",
+   "20 DB Snatches (50/35 lb)",
+   "100 Double-unders",
+   "12 Bar Muscle-ups"
+  ],
+  "lines_kg": [
+   "100 Double-unders",
+   "20 Overhead Squats (52/36 kg)",
+   "100 Double-unders",
+   "12 Ring Muscle-ups",
+   "100 Double-unders",
+   "20 DB Snatches (22.5/15 kg)",
+   "100 Double-unders",
+   "12 Bar Muscle-ups"
+  ],
+  "header_kg": "2 Runden for time, 14 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Dumbbell",
+   "Rope",
+   "Rig"
+  ]
+ },
+ {
+  "id": "18.4",
+  "year": 2018,
+  "format": "For Time",
+  "minutes": 9,
+  "header": "For time, 9 min Cap",
+  "lines_lb": [
+   "21-15-9 Deadlifts (225/155 lb) + Handstand Push-ups",
+   "21-15-9 Deadlifts (315/205 lb) + 50-ft Handstand Walk"
+  ],
+  "lines_kg": [
+   "21-15-9 Deadlifts (102/70 kg) + Handstand Push-ups",
+   "21-15-9 Deadlifts (143/93 kg) + 15-m Handstand Walk"
+  ],
+  "header_kg": "For time, 9 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Handstand"
+  ]
+ },
+ {
+  "id": "18.5",
+  "year": 2018,
+  "format": "AMRAP",
+  "minutes": 7,
+  "header": "AMRAP 7 min",
+  "lines_lb": [
+   "3-6-9-12… Thrusters (100/65 lb)",
+   "3-6-9-12… Chest-to-Bar Pull-ups"
+  ],
+  "lines_kg": [
+   "3-6-9-12… Thrusters (45/29 kg)",
+   "3-6-9-12… Chest-to-Bar Pull-ups"
+  ],
+  "header_kg": "AMRAP 7 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "19.1",
+  "year": 2019,
+  "format": "AMRAP",
+  "minutes": 15,
+  "header": "AMRAP 15 min",
+  "lines_lb": [
+   "19 Wall Balls (20 lb auf 10 ft / 14 lb auf 9 ft)",
+   "19 Cal Row"
+  ],
+  "lines_kg": [
+   "19 Wall Balls (9 kg auf 3 m / 6 kg auf 2.7 m)",
+   "19 Cal Row"
+  ],
+  "header_kg": "AMRAP 15 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Rower",
+   "Wall Ball"
+  ]
+ },
+ {
+  "id": "19.2",
+  "year": 2019,
+  "format": "Ladder",
+  "minutes": 8,
+  "header": "Start mit 8-Min-Uhr, +4 min bei Abschluss",
+  "lines_lb": [
+   "25 Toes-to-Bar, 50 Double-unders, Squat Cleans: 15 (135/85), 13 (185/115), 11 (225/145), 9 (225/145), 7 (225/145 lb) …"
+  ],
+  "lines_kg": [
+   "25 Toes-to-Bar, 50 Double-unders, Squat Cleans: 15 (135/85), 13 (185/115), 11 (225/145), 9 (225/145), 7 (102/66 kg) …"
+  ],
+  "header_kg": "Start mit 8-Min-Uhr, +4 min bei Abschluss",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rope",
+   "Rig"
+  ]
+ },
+ {
+  "id": "19.3",
+  "year": 2019,
+  "format": "For Time",
+  "minutes": 10,
+  "header": "For time, 10 min Cap",
+  "lines_lb": [
+   "200-ft DB Overhead Lunge (50/35 lb)",
+   "50 DB Box Step-ups",
+   "50 Strict Handstand Push-ups",
+   "200-ft Handstand Walk"
+  ],
+  "lines_kg": [
+   "61-m DB Overhead Lunge (22.5/15 kg)",
+   "50 DB Box Step-ups",
+   "50 Strict Handstand Push-ups",
+   "61-m Handstand Walk"
+  ],
+  "header_kg": "For time, 10 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Dumbbell",
+   "Box",
+   "Handstand"
+  ]
+ },
+ {
+  "id": "19.4",
+  "year": 2019,
+  "format": "For Time",
+  "minutes": 12,
+  "header": "For total time, 12 min Cap",
+  "lines_lb": [
+   "3 Runden: 10 Snatches (95/65 lb) + 12 Bar-facing Burpees",
+   "3 min Pause",
+   "3 Runden: 10 Bar Muscle-ups + 12 Bar-facing Burpees"
+  ],
+  "lines_kg": [
+   "3 Runden: 10 Snatches (43/29 kg) + 12 Bar-facing Burpees",
+   "3 min Pause",
+   "3 Runden: 10 Bar Muscle-ups + 12 Bar-facing Burpees"
+  ],
+  "header_kg": "For total time, 12 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "19.5",
+  "year": 2019,
+  "format": "For Time",
+  "minutes": 20,
+  "header": "For time, 20 min Cap",
+  "lines_lb": [
+   "33-27-21-15-9 Thrusters (95/65 lb)",
+   "33-27-21-15-9 Chest-to-Bar Pull-ups"
+  ],
+  "lines_kg": [
+   "33-27-21-15-9 Thrusters (43/29 kg)",
+   "33-27-21-15-9 Chest-to-Bar Pull-ups"
+  ],
+  "header_kg": "For time, 20 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "20.1",
+  "year": 2020,
+  "format": "For Time",
+  "minutes": 15,
+  "header": "10 Runden for time, 15 min Cap",
+  "lines_lb": [
+   "8 Ground-to-Overheads (95/65 lb)",
+   "10 Bar-facing Burpees"
+  ],
+  "lines_kg": [
+   "8 Ground-to-Overheads (43/29 kg)",
+   "10 Bar-facing Burpees"
+  ],
+  "header_kg": "10 Runden for time, 15 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "20.2",
+  "year": 2020,
+  "format": "AMRAP",
+  "minutes": 20,
+  "header": "AMRAP 20 min",
+  "lines_lb": [
+   "4 DB Thrusters (50/35 lb)",
+   "6 Toes-to-Bar",
+   "24 Double-unders"
+  ],
+  "lines_kg": [
+   "4 DB Thrusters (22.5/15 kg)",
+   "6 Toes-to-Bar",
+   "24 Double-unders"
+  ],
+  "header_kg": "AMRAP 20 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Dumbbell",
+   "Rope",
+   "Rig"
+  ]
+ },
+ {
+  "id": "20.3",
+  "year": 2020,
+  "format": "For Time",
+  "minutes": 9,
+  "header": "For time, 9 min Cap",
+  "lines_lb": [
+   "21-15-9 Deadlifts (225/155 lb) + Handstand Push-ups",
+   "21-15-9 Deadlifts (315/205 lb) + 50-ft Handstand Walk"
+  ],
+  "lines_kg": [
+   "21-15-9 Deadlifts (102/70 kg) + Handstand Push-ups",
+   "21-15-9 Deadlifts (143/93 kg) + 15-m Handstand Walk"
+  ],
+  "header_kg": "For time, 9 min Cap",
+  "repeatOf": "18.4",
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Handstand"
+  ]
+ },
+ {
+  "id": "20.4",
+  "year": 2020,
+  "format": "For Time",
+  "minutes": null,
+  "header": "For time, Box Jumps und Clean & Jerks mit steigendem Gewicht",
+  "lines_lb": [
+   "30 Box Jumps, 15 Clean & Jerks (95/65 lb), 30 Box Jumps, 15 C&J (135/85 lb), 30 Box Jumps, … (weiterer Verlauf nicht verifiziert)"
+  ],
+  "lines_kg": [
+   "30 Box Jumps, 15 Clean & Jerks (43/29 kg), 30 Box Jumps, 15 C&J (61/39 kg), 30 Box Jumps, … (weiterer Verlauf nicht verifiziert)"
+  ],
+  "header_kg": "For time, Box Jumps und Clean & Jerks mit steigendem Gewicht",
+  "repeatOf": null,
+  "unverified": true,
+  "equipment": [
+   "Barbell",
+   "Box"
+  ]
+ },
+ {
+  "id": "20.5",
+  "year": 2020,
+  "format": "For Time",
+  "minutes": 20,
+  "header": "For time, 20 min Cap",
+  "lines_lb": [
+   "40 Muscle-ups",
+   "80 Cal Row",
+   "120 Wall Balls (20/14 lb)"
+  ],
+  "lines_kg": [
+   "40 Muscle-ups",
+   "80 Cal Row",
+   "120 Wall Balls (9/6 kg)"
+  ],
+  "header_kg": "For time, 20 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Rower",
+   "Wall Ball",
+   "Rig"
+  ]
+ },
+ {
+  "id": "21.1",
+  "year": 2021,
+  "format": "For Time",
+  "minutes": 15,
+  "header": "For time, 15 min Cap",
+  "lines_lb": [
+   "1-3-6-9-15-21 Wall Walks",
+   "10-30-60-90-150-210 Double-unders (abwechselnd)"
+  ],
+  "lines_kg": [
+   "1-3-6-9-15-21 Wall Walks",
+   "10-30-60-90-150-210 Double-unders (abwechselnd)"
+  ],
+  "header_kg": "For time, 15 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Rope",
+   "Handstand"
+  ]
+ },
+ {
+  "id": "21.2",
+  "year": 2021,
+  "format": "For Time",
+  "minutes": null,
+  "header": "For time",
+  "lines_lb": [
+   "10-20-30-40-50 Dumbbell Snatches (50/35 lb)",
+   "je Satz 15 Burpee Box Jump-overs (24/20 in)"
+  ],
+  "lines_kg": [
+   "10-20-30-40-50 Dumbbell Snatches (22.5/15 kg)",
+   "je Satz 15 Burpee Box Jump-overs (60/50 cm)"
+  ],
+  "header_kg": "For time",
+  "repeatOf": "17.1",
+  "unverified": true,
+  "equipment": [
+   "Dumbbell",
+   "Box"
+  ]
+ },
+ {
+  "id": "21.3",
+  "year": 2021,
+  "format": "For Time",
+  "minutes": 15,
+  "header": "For time, 15 min Cap",
+  "lines_lb": [
+   "15 Front Squats (95/65 lb), 30 Toes-to-Bar, 15 Thrusters",
+   "15 Front Squats, 30 Chest-to-Bar Pull-ups, 15 Thrusters",
+   "15 Front Squats, 30 Bar Muscle-ups, 15 Thrusters"
+  ],
+  "lines_kg": [
+   "15 Front Squats (43/29 kg), 30 Toes-to-Bar, 15 Thrusters",
+   "15 Front Squats, 30 Chest-to-Bar Pull-ups, 15 Thrusters",
+   "15 Front Squats, 30 Bar Muscle-ups, 15 Thrusters"
+  ],
+  "header_kg": "For time, 15 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "21.4",
+  "year": 2021,
+  "format": "For Load",
+  "minutes": 7,
+  "header": "For load, 7 min Cap (direkt nach 21.3)",
+  "lines_lb": [
+   "1 Deadlift, 1 Clean, 1 Hang Clean, 1 Jerk (Komplex, so schwer wie möglich)"
+  ],
+  "lines_kg": [
+   "1 Deadlift, 1 Clean, 1 Hang Clean, 1 Jerk (Komplex, so schwer wie möglich)"
+  ],
+  "header_kg": "For load, 7 min Cap (direkt nach 21.3)",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "22.1",
+  "year": 2022,
+  "format": "AMRAP",
+  "minutes": 15,
+  "header": "AMRAP 15 min",
+  "lines_lb": [
+   "3 Wall Walks",
+   "12 DB Snatches (50/35 lb)",
+   "15 Box Jump-overs (24/20 in)"
+  ],
+  "lines_kg": [
+   "3 Wall Walks",
+   "12 DB Snatches (22.5/15 kg)",
+   "15 Box Jump-overs (60/50 cm)"
+  ],
+  "header_kg": "AMRAP 15 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Dumbbell",
+   "Box",
+   "Handstand"
+  ]
+ },
+ {
+  "id": "22.2",
+  "year": 2022,
+  "format": "For Time",
+  "minutes": 10,
+  "header": "For time, 10 min Cap",
+  "lines_lb": [
+   "1-2-3-…-10-…-3-2-1 Deadlifts (225/155 lb)",
+   "1-2-3-…-10-…-3-2-1 Bar-facing Burpees"
+  ],
+  "lines_kg": [
+   "1-2-3-…-10-…-3-2-1 Deadlifts (102/70 kg)",
+   "1-2-3-…-10-…-3-2-1 Bar-facing Burpees"
+  ],
+  "header_kg": "For time, 10 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "22.3",
+  "year": 2022,
+  "format": "For Time",
+  "minutes": 12,
+  "header": "For time, 12 min Cap",
+  "lines_lb": [
+   "21 Pull-ups, 42 Double-unders, 21 Thrusters (95/65 lb)",
+   "18 Chest-to-Bar Pull-ups, 36 Double-unders, 18 Thrusters (115/75 lb)",
+   "15 Bar Muscle-ups, 30 Double-unders, 15 Thrusters (135/85 lb)"
+  ],
+  "lines_kg": [
+   "21 Pull-ups, 42 Double-unders, 21 Thrusters (43/29 kg)",
+   "18 Chest-to-Bar Pull-ups, 36 Double-unders, 18 Thrusters (52/34 kg)",
+   "15 Bar Muscle-ups, 30 Double-unders, 15 Thrusters (61/39 kg)"
+  ],
+  "header_kg": "For time, 12 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rope",
+   "Rig"
+  ]
+ },
+ {
+  "id": "23.1",
+  "year": 2023,
+  "format": "AMRAP",
+  "minutes": 14,
+  "header": "AMRAP 14 min",
+  "lines_lb": [
+   "60 Cal Row, 50 Toes-to-Bar, 40 Wall Balls (20 lb/10 ft, 14 lb/9 ft), 30 Cleans (135/95 lb), 20 Muscle-ups"
+  ],
+  "lines_kg": [
+   "60 Cal Row, 50 Toes-to-Bar, 40 Wall Balls (9 kg/3 m, 6 kg/2.7 m), 30 Cleans (61/43 kg), 20 Muscle-ups"
+  ],
+  "header_kg": "AMRAP 14 min",
+  "repeatOf": "14.4",
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rower",
+   "Wall Ball",
+   "Rig"
+  ]
+ },
+ {
+  "id": "23.2A",
+  "year": 2023,
+  "format": "AMRAP",
+  "minutes": 15,
+  "header": "AMRAP 15 min",
+  "lines_lb": [
+   "5 Burpee Pull-ups, 10 Shuttle Runs (1 Rep = 50 ft)",
+   "je Runde +5 Burpee Pull-ups"
+  ],
+  "lines_kg": [
+   "5 Burpee Pull-ups, 10 Shuttle Runs (1 Rep = 15 m)",
+   "je Runde +5 Burpee Pull-ups"
+  ],
+  "header_kg": "AMRAP 15 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Rig"
+  ]
+ },
+ {
+  "id": "23.2B",
+  "year": 2023,
+  "format": "For Load",
+  "minutes": 5,
+  "header": "5 min",
+  "lines_lb": [
+   "1RM Thruster (vom Boden)"
+  ],
+  "lines_kg": [
+   "1RM Thruster (vom Boden)"
+  ],
+  "header_kg": "5 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ },
+ {
+  "id": "23.3",
+  "year": 2023,
+  "format": "Ladder",
+  "minutes": 6,
+  "header": "Gestaffelt, Start 6-Min-Cap, +3 min bei Abschluss",
+  "lines_lb": [
+   "5 Wall Walks, 50 Double-unders, 15 Snatches (65/95 lb Frauen, 95/135 lb Männer)",
+   "5 Wall Walks, 50 Double-unders, 12 Snatches (weiteres Gewicht)",
+   "+3 min: 20 Strict HSPU, 50 Double-unders, 9 Snatches",
+   "+3 min: 20 Strict HSPU, 50 Double-unders, 6 Snatches",
+   "Gewichte: Frauen 65/95/125/155 lb, Männer 95/135/185/225 lb"
+  ],
+  "lines_kg": [
+   "5 Wall Walks, 50 Double-unders, 15 Snatches (29/43 kg Frauen, 43/61 kg Männer)",
+   "5 Wall Walks, 50 Double-unders, 12 Snatches (weiteres Gewicht)",
+   "+3 min: 20 Strict HSPU, 50 Double-unders, 9 Snatches",
+   "+3 min: 20 Strict HSPU, 50 Double-unders, 6 Snatches",
+   "Gewichte: Frauen 29/43/57/70 kg, Männer 43/61/84/102 kg"
+  ],
+  "header_kg": "Gestaffelt, Start 6-Min-Cap, +3 min bei Abschluss",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rope",
+   "Handstand"
+  ]
+ },
+ {
+  "id": "24.1",
+  "year": 2024,
+  "format": "For Time",
+  "minutes": 15,
+  "header": "For time, 15 min Cap",
+  "lines_lb": [
+   "Dumbbell Snatches (Arm 1, dann Arm 2) abwechselnd mit Lateral Burpees über die Hantel",
+   "Rep-Schema absteigend (21-15-9); DB 50/35 lb"
+  ],
+  "lines_kg": [
+   "Dumbbell Snatches (Arm 1, dann Arm 2) abwechselnd mit Lateral Burpees über die Hantel",
+   "Rep-Schema absteigend (21-15-9); DB 22.5/15 kg"
+  ],
+  "header_kg": "For time, 15 min Cap",
+  "repeatOf": null,
+  "unverified": true,
+  "equipment": [
+   "Dumbbell"
+  ]
+ },
+ {
+  "id": "24.2",
+  "year": 2024,
+  "format": "AMRAP",
+  "minutes": 20,
+  "header": "AMRAP 20 min",
+  "lines_lb": [
+   "300-m Row",
+   "10 Deadlifts (135/95 lb)",
+   "50 Single-unders"
+  ],
+  "lines_kg": [
+   "300-m Row",
+   "10 Deadlifts (61/43 kg)",
+   "50 Single-unders"
+  ],
+  "header_kg": "AMRAP 20 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rower",
+   "Rope"
+  ]
+ },
+ {
+  "id": "24.3",
+  "year": 2024,
+  "format": "For Time",
+  "minutes": 15,
+  "header": "For time, 15 min Cap",
+  "lines_lb": [
+   "5 Runden: 10 Thrusters (95/65 lb) + 10 Chest-to-Bar Pull-ups",
+   "1 min Pause",
+   "5 Runden: 7 Thrusters (135/95 lb) + 7 Bar Muscle-ups"
+  ],
+  "lines_kg": [
+   "5 Runden: 10 Thrusters (43/29 kg) + 10 Chest-to-Bar Pull-ups",
+   "1 min Pause",
+   "5 Runden: 7 Thrusters (61/43 kg) + 7 Bar Muscle-ups"
+  ],
+  "header_kg": "For time, 15 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "25.1",
+  "year": 2025,
+  "format": "AMRAP",
+  "minutes": 15,
+  "header": "AMRAP 15 min",
+  "lines_lb": [
+   "3 Lateral Burpees über die Hantel",
+   "3 DB Hang Clean-to-Overheads",
+   "30-ft Walking Lunge",
+   "Nach jeder Runde +3 Reps bei Burpees und Hang Clean-to-Overheads",
+   "DB 50/35 lb"
+  ],
+  "lines_kg": [
+   "3 Lateral Burpees über die Hantel",
+   "3 DB Hang Clean-to-Overheads",
+   "9-m Walking Lunge",
+   "Nach jeder Runde +3 Reps bei Burpees und Hang Clean-to-Overheads",
+   "DB 22.5/15 kg"
+  ],
+  "header_kg": "AMRAP 15 min",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Dumbbell"
+  ]
+ },
+ {
+  "id": "25.2",
+  "year": 2025,
+  "format": "For Time",
+  "minutes": 12,
+  "header": "For time, 12 min Cap",
+  "lines_lb": [
+   "21 Pull-ups, 42 Double-unders, 21 Thrusters",
+   "18 Chest-to-Bar Pull-ups, 36 Double-unders, 18 Thrusters",
+   "15 Bar Muscle-ups, 30 Double-unders, 15 Thrusters"
+  ],
+  "lines_kg": [
+   "21 Pull-ups, 42 Double-unders, 21 Thrusters",
+   "18 Chest-to-Bar Pull-ups, 36 Double-unders, 18 Thrusters",
+   "15 Bar Muscle-ups, 30 Double-unders, 15 Thrusters"
+  ],
+  "header_kg": "For time, 12 min Cap",
+  "repeatOf": "22.3",
+  "unverified": false,
+  "equipment": [
+   "Barbell",
+   "Rope",
+   "Rig"
+  ]
+ },
+ {
+  "id": "25.3",
+  "year": 2025,
+  "format": "For Time",
+  "minutes": 20,
+  "header": "For time, 20 min Cap",
+  "lines_lb": [
+   "Wall Walks (je 5 zwischen den Blöcken), 50 Cal Row, 25 Deadlifts, 25 Cleans, 25 Snatches",
+   "Gewichte (laut einer Quelle): Männer 225/135/95 lb, Frauen 155/85/65 lb",
+   "Genaue Reihenfolge und Gewichte bitte offiziell prüfen"
+  ],
+  "lines_kg": [
+   "Wall Walks (je 5 zwischen den Blöcken), 50 Cal Row, 25 Deadlifts, 25 Cleans, 25 Snatches",
+   "Gewichte (laut einer Quelle): Männer 102/61/43 kg, Frauen 70/39/29 kg",
+   "Genaue Reihenfolge und Gewichte bitte offiziell prüfen"
+  ],
+  "header_kg": "For time, 20 min Cap",
+  "repeatOf": null,
+  "unverified": true,
+  "equipment": [
+   "Barbell",
+   "Rower",
+   "Handstand"
+  ]
+ },
+ {
+  "id": "26.1",
+  "year": 2026,
+  "format": "For Time",
+  "minutes": 12,
+  "header": "For time, 12 min Cap",
+  "lines_lb": [
+   "20 Wall Balls, 18 Box Jump-overs",
+   "30 Wall Balls, 18 Box Jump-overs",
+   "40 Wall Balls, 18 Medicine-Ball Box Step-overs",
+   "66 Wall Balls, 18 Medicine-Ball Box Step-overs",
+   "40 Wall Balls, 18 Box Jump-overs",
+   "30 Wall Balls, 18 Box Jump-overs",
+   "20 Wall Balls",
+   "Männer: 20 lb auf 10 ft, 24-in Box; Frauen: 14 lb auf 9 ft, 20-in Box"
+  ],
+  "lines_kg": [
+   "20 Wall Balls, 18 Box Jump-overs",
+   "30 Wall Balls, 18 Box Jump-overs",
+   "40 Wall Balls, 18 Medicine-Ball Box Step-overs",
+   "66 Wall Balls, 18 Medicine-Ball Box Step-overs",
+   "40 Wall Balls, 18 Box Jump-overs",
+   "30 Wall Balls, 18 Box Jump-overs",
+   "20 Wall Balls",
+   "Männer: 9 kg auf 3 m, 60-cm Box; Frauen: 6 kg auf 2.7 m, 50-cm Box"
+  ],
+  "header_kg": "For time, 12 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Wall Ball",
+   "Box"
+  ]
+ },
+ {
+  "id": "26.2",
+  "year": 2026,
+  "format": "For Time",
+  "minutes": 15,
+  "header": "For time, 15 min Cap",
+  "lines_lb": [
+   "80-ft DB Overhead Walking Lunge, 20 alternierende DB Snatches, 20 Pull-ups",
+   "80-ft DB Overhead Walking Lunge, 20 alternierende DB Snatches, 20 Chest-to-Bar Pull-ups",
+   "80-ft DB Overhead Walking Lunge, 20 alternierende DB Snatches, 20 Ring Muscle-ups",
+   "DB 50/35 lb"
+  ],
+  "lines_kg": [
+   "24-m DB Overhead Walking Lunge, 20 alternierende DB Snatches, 20 Pull-ups",
+   "24-m DB Overhead Walking Lunge, 20 alternierende DB Snatches, 20 Chest-to-Bar Pull-ups",
+   "24-m DB Overhead Walking Lunge, 20 alternierende DB Snatches, 20 Ring Muscle-ups",
+   "DB 22.5/15 kg"
+  ],
+  "header_kg": "For time, 15 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Dumbbell",
+   "Rig"
+  ]
+ },
+ {
+  "id": "26.3",
+  "year": 2026,
+  "format": "For Time",
+  "minutes": 16,
+  "header": "For time, 16 min Cap",
+  "lines_lb": [
+   "2 Runden: 12 Burpees über die Stange, 12 Cleans (Gewicht 1), 12 Burpees über die Stange, 12 Thrusters (Gewicht 1)",
+   "2 Runden mit Gewicht 2, 2 Runden mit Gewicht 3",
+   "Gewichte: Männer 95/115/135 lb, Frauen 65/75/85 lb"
+  ],
+  "lines_kg": [
+   "2 Runden: 12 Burpees über die Stange, 12 Cleans (Gewicht 1), 12 Burpees über die Stange, 12 Thrusters (Gewicht 1)",
+   "2 Runden mit Gewicht 2, 2 Runden mit Gewicht 3",
+   "Gewichte: Männer 43/52/61 kg, Frauen 29/34/39 kg"
+  ],
+  "header_kg": "For time, 16 min Cap",
+  "repeatOf": null,
+  "unverified": false,
+  "equipment": [
+   "Barbell"
+  ]
+ }
+]

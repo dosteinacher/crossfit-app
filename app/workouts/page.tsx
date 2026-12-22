@@ -71,6 +71,12 @@ export default function WorkoutsPage() {
   }, [filter, ratingFilter]);
 
   useEffect(() => {
+    // Links back from /workouts/open carry ?filter=… for the tab to show.
+    const requested = new URLSearchParams(window.location.search).get('filter');
+    if (requested && FILTERS.some((item) => item.value === requested)) setFilter(requested as WorkoutFilter);
+  }, []);
+
+  useEffect(() => {
     if (filter !== 'past') setRatingFilter('all');
     setSearch('');
     setPage(1);
@@ -159,7 +165,13 @@ export default function WorkoutsPage() {
         <div className="mx-auto max-w-[1120px] px-4 py-6 md:py-10">
 
           <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-            <SegmentedControl items={FILTERS} value={filter} onChange={setFilter} ariaLabel="Filter workouts" className="max-w-full" />
+            <div className="flex flex-wrap items-center gap-3">
+              <SegmentedControl items={FILTERS} value={filter} onChange={setFilter} ariaLabel="Filter workouts" className="max-w-full" />
+              <span aria-hidden="true" className="h-8 w-px bg-[#C9CBC4]" />
+              <Link href="/workouts/open" className="inline-flex min-h-11 items-center rounded-sm border border-ink bg-paper px-4 text-sm font-bold text-ink hover:bg-ink hover:text-lime">
+                ★ CrossFit Open
+              </Link>
+            </div>
             {filter === 'past' && (
               <select
                 id="workout-rating-filter"
