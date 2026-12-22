@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 import {
-  OPEN_WORKOUTS, OPEN_YEARS, compareOpenIds, filterOpen, openById, openByYear, openLines, openStamp, openStats,
+  OPEN_WORKOUTS, OPEN_YEARS, compareOpenIds, filterOpen, openById, openByYear, openLines, openStamp, openStats, openToNotation,
 } from './openWorkouts';
+import { parseWorkout } from './workoutNotation';
 
 describe('openWorkouts data', () => {
   it('has 73 workouts over 16 years, 2011–2026', () => {
@@ -68,5 +69,35 @@ describe('openWorkouts helpers', () => {
     const w = openById('11.4')!;
     assert.ok(openLines(w, 'lb').some((l) => l.includes('120/90 lb')));
     assert.ok(openLines(w, 'kg').some((l) => l.includes('54/41 kg')));
+  });
+});
+
+describe('openToNotation', () => {
+  it('writes a part line, movements with loads and text lines', () => {
+    assert.equal(openToNotation(openById('11.4')!), [
+      '# Open 11.4 | 10 | AMRAP',
+      '60 Bar-facing Burpees',
+      '30 Overhead Squats @ 54/41 kg',
+      '10 Muscle-ups',
+    ].join('\n'));
+    const t = openToNotation(openById('24.2')!, 'lb').split('\n');
+    assert.deepEqual(t, ['# Open 24.2 | 20 | AMRAP', '- 300-m Row', '10 Deadlifts @ 135/95 lb', '50 Single-unders']);
+  });
+
+  it('keeps informative headers and flags unverified workouts', () => {
+    const t = openToNotation(openById('25.3')!).split('\n');
+    assert.equal(t[0], '# Open 25.3 | 20 | For Time');
+    assert.equal(t[t.length - 1], '! Check official standards: games.crossfit.com/workouts/open');
+    const ladder = openToNotation(openById('23.3')!).split('\n');
+    assert.equal(ladder[0], '# Open 23.3 | 6 | For Time');
+    assert.ok(ladder[1].startsWith('Gestaffelt'));
+  });
+
+  it('reads back as parts the board understands', () => {
+    for (const w of OPEN_WORKOUTS) {
+      const parsed = parseWorkout(openToNotation(w));
+      assert.equal(parsed.parts.length, 1, w.id);
+      assert.equal(parsed.parts[0].title, `Open ${w.id}`, w.id);
+    }
   });
 });

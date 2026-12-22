@@ -103,3 +103,27 @@ export function openStamp(w: OpenWorkout): string {
   const prefix = w.format === 'AMRAP' ? '' : w.format === 'Ladder' ? 'START ' : 'CAP ';
   return `${name} · ${prefix}${w.minutes}′`;
 }
+
+const SIMPLE_HEADER = /^(?:AMRAP|For time),?\s*\d+\s*min(?:\s*cap)?$/i;
+
+/**
+ * PURE notation for an Open workout, for the board and for "Plan as class".
+ * Part line, then the header when it adds information, then one line per
+ * movement (leading reps → movement, trailing "(… kg)" → "@ …"); other lines
+ * become text lines ("- …"). Unverified workouts end with a note.
+ */
+export function openToNotation(w: OpenWorkout, unit: OpenUnit = 'kg'): string {
+  const format = w.format === 'AMRAP' || w.format === 'For Time' || w.format === 'For Load' ? w.format : 'For Time';
+  const head = ['# Open ' + w.id, w.minutes != null ? String(w.minutes) : '', format].filter(Boolean).join(' | ');
+  const out = [head];
+  const header = openHeader(w, unit);
+  if (!SIMPLE_HEADER.test(header.trim())) out.push(header);
+  for (const line of openLines(w, unit)) {
+    const m = line.match(/^((?:\d[\d\-–…+.]*|Max)\s+)(.+)$/);
+    if (!m) { out.push(`- ${line}`); continue; }
+    const load = m[2].match(/\s*\(([^()]*\d[^()]*(?:kg|lb|cm)[^()]*)\)\s*$/);
+    out.push(load ? `${m[1]}${m[2].slice(0, load.index).trim()} @ ${load[1]}` : `${m[1]}${m[2]}`);
+  }
+  if (w.unverified) out.push('! Check official standards: games.crossfit.com/workouts/open');
+  return out.join('\n');
+}
