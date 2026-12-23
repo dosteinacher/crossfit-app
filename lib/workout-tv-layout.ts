@@ -23,3 +23,20 @@ export function getUniqueWorkoutStamps(stamps: Array<string | undefined>) {
     return true;
   });
 }
+
+export function getWorkoutHeaderStamps(
+  part: { minutes?: number; format?: string; team?: string; meta?: string[] } | undefined,
+  schemeNames: string[] = []
+) {
+  const labels = getUniqueWorkoutStamps([
+    part?.minutes ? `${part.minutes} min` : undefined,
+    part?.format,
+    part?.team,
+    ...(part?.meta || []),
+    ...schemeNames,
+  ]);
+  return labels.map((label) => ({
+    label,
+    emphasis: label === part?.format,
+  }));
+}

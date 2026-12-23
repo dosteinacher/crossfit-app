@@ -5,6 +5,7 @@ import {
   getFitScaleCandidates,
   getTotalMovementCount,
   getUniqueWorkoutStamps,
+  getWorkoutHeaderStamps,
 } from './workout-tv-layout';
 
 function movement(line: number): WorkoutBlock {
@@ -29,6 +30,22 @@ describe('TV board layout helpers', () => {
     assert.deepEqual(
       getUniqueWorkoutStamps(['2 Rounds', '2  ROUNDS', undefined, 'Team of 3']),
       ['2 Rounds', 'Team of 3']
+    );
+  });
+
+  it('shows every main-line detail in header order', () => {
+    assert.deepEqual(
+      getWorkoutHeaderStamps({
+        minutes: 25,
+        format: 'FOR TIME',
+        team: 'Team of 3',
+        meta: [],
+      }),
+      [
+        { label: '25 min', emphasis: false },
+        { label: 'FOR TIME', emphasis: true },
+        { label: 'Team of 3', emphasis: false },
+      ]
     );
   });
 });

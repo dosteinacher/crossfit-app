@@ -11,7 +11,7 @@ import { parseWorkout } from '@/lib/workoutNotation';
 import {
   getFitScaleCandidates,
   getTotalMovementCount,
-  getUniqueWorkoutStamps,
+  getWorkoutHeaderStamps,
 } from '@/lib/workout-tv-layout';
 
 type BoardWorkout = WorkoutWithDetails & { guests: Guest[] };
@@ -74,6 +74,7 @@ function WorkoutTvContent({
   const contentRef = useRef<HTMLDivElement>(null);
   const [fitScale, setFitScale] = useState(1);
   const { groups, notes, schemes } = useMemo(() => getPartGroups(part), [part]);
+  const headerStamps = getWorkoutHeaderStamps(part, schemes.map((scheme) => scheme.name));
   const movementCount = getTotalMovementCount(groups);
   const twoColumns = movementCount > 6;
   const repeatNote = notes.some((note) => /\b(?:repeat|again|wieder|beginnt|start again|loop)\b/i.test(note.name));
@@ -124,20 +125,16 @@ function WorkoutTvContent({
       >
         {(part || schemes.length > 0) && (
           <div className="mb-[1.1em] flex min-h-[2em] flex-wrap items-center gap-[.45em]">
-            {part?.format && (
-              <span className="rounded-sm bg-lime px-[.55em] py-[.2em] font-display text-[1.625em] font-extrabold uppercase leading-none text-ink">
-                {part.format}
+            {headerStamps.map(({ label, emphasis }, index) => (
+              <span
+                key={`${label}-${index}`}
+                className={emphasis
+                  ? 'rounded-sm bg-lime px-[.55em] py-[.2em] font-display text-[1.625em] font-extrabold uppercase leading-none text-ink'
+                  : `rounded-sm border-2 px-[.55em] py-[.16em] font-display text-[1.5em] font-extrabold uppercase leading-none ${dark ? 'border-white/60 text-white' : 'border-ink text-ink'}`}
+              >
+                {label}
               </span>
-            )}
-            {getUniqueWorkoutStamps([part?.team, ...(part?.meta || []), ...schemes.map((scheme) => scheme.name)])
-              .map((stamp, index) => (
-                <span
-                  key={`${stamp}-${index}`}
-                  className={`rounded-sm border-2 px-[.55em] py-[.16em] font-display text-[1.5em] font-extrabold uppercase leading-none ${dark ? 'border-white/60 text-white' : 'border-ink text-ink'}`}
-                >
-                  {stamp}
-                </span>
-              ))}
+            ))}
             {repeatNote && (
               <span className={`rounded-sm border-2 px-[.55em] py-[.16em] font-display text-[1.5em] font-extrabold uppercase leading-none ${dark ? 'border-white/60 text-white' : 'border-ink text-ink'}`}>
                 ↻ Repeat until time
