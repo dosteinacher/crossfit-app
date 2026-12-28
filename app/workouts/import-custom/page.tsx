@@ -151,11 +151,12 @@ export default function ImportCustomPage() {
           
           // Create a title from the date
           const date = new Date(dateTime);
-          const title = `Workout ${date.toLocaleDateString('en-US', { 
+          const title = `Workout ${date.toLocaleDateString('en-GB', {
             month: 'short', 
             day: 'numeric',
             hour: '2-digit',
-            minute: '2-digit'
+            minute: '2-digit',
+            hourCycle: 'h23'
           })}`;
 
           const response = await fetch('/api/workouts', {

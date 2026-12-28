@@ -125,6 +125,7 @@ export default function WorkoutFormBody({
                   value={time}
                   onChange={(e) => onTimeChange(e.target.value)}
                   required
+                  lang="de-CH"
                   className="w-full bg-transparent text-sm font-semibold text-ink focus:outline-none"
                 />
               </label>
@@ -258,6 +259,7 @@ export default function WorkoutFormBody({
                 value={time}
                 onChange={(e) => onTimeChange(e.target.value)}
                 required
+                lang="de-CH"
                 className="min-h-12 w-full rounded-sm border border-line bg-paper px-3 py-2 text-base text-ink focus:border-ink focus:outline-none focus:ring-[3px] focus:ring-ink/15"
               />
             </div>

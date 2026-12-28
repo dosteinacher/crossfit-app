@@ -122,7 +122,7 @@ export default function AdminOverviewPage() {
       for (const w of workouts) {
         const d = new Date(w.date);
         const dateStr = d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
-        const timeStr = d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+        const timeStr = d.toLocaleTimeString('de-CH', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
         lines.push(`${dateStr}, ${timeStr} – ${w.title} (${w.workout_type})`);
 
         const names: string[] = [

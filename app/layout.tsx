@@ -24,7 +24,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="de-CH">
       <body className={`${barlow.variable} ${barlowCondensed.variable}`}>
         {children}
       </body>
