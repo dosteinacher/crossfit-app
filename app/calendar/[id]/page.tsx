@@ -6,6 +6,7 @@ import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import { Card, Loading, Button, ErrorMessage, SuccessMessage } from '@/components/ui';
 import { format } from 'date-fns';
+import TimeInput24 from '@/components/TimeInput24';
 
 export default function PollDetailPage() {
   const router = useRouter();
@@ -21,6 +22,7 @@ export default function PollDetailPage() {
   const [newTime, setNewTime] = useState('');
   const [newLabel, setNewLabel] = useState('');
   const [addingOption, setAddingOption] = useState(false);
+  const isNewTimeValid = /^([01]\d|2[0-3]):[0-5]\d$/.test(newTime);
 
   useEffect(() => {
     fetchData();
@@ -313,11 +315,10 @@ export default function PollDetailPage() {
                     onChange={(e) => setNewDate(e.target.value)}
                     className="px-3 py-2 bg-pure-bg border border-gray-300 text-pure-ink rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-pure-green"
                   />
-                  <input
-                    type="time"
+                  <TimeInput24
                     value={newTime}
-                    onChange={(e) => setNewTime(e.target.value)}
-                    lang="de-CH"
+                    onChange={setNewTime}
+                    ariaLabel="Time in 24-hour format"
                     className="px-3 py-2 bg-pure-bg border border-gray-300 text-pure-ink rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-pure-green"
                   />
                   <input
@@ -328,7 +329,10 @@ export default function PollDetailPage() {
                     className="px-3 py-2 bg-pure-bg border border-gray-300 text-pure-ink rounded-lg text-sm placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-pure-green"
                   />
                 </div>
-                <Button onClick={handleAddOption} disabled={addingOption || !newDate || !newTime}>
+                <Button
+                  onClick={handleAddOption}
+                  disabled={addingOption || !newDate || !isNewTimeValid}
+                >
                   {addingOption ? 'Adding…' : 'Add date & notify voters'}
                 </Button>
               </div>
