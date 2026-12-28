@@ -57,7 +57,7 @@ export async function sendCalendarInvite(
           <h2>Workout Cancelled</h2>
           <p>The following workout has been cancelled:</p>
           <h3>${workout.title}</h3>
-          <p><strong>Date:</strong> ${new Date(workout.date).toLocaleString()}</p>
+          <p><strong>Date:</strong> ${new Date(workout.date).toLocaleString('de-CH', { hourCycle: 'h23' })}</p>
           ${workout.description ? `<p><strong>Description:</strong> ${workout.description}</p>` : ''}
           <p>The calendar event has been removed from your calendar.</p>
         `;
@@ -67,7 +67,7 @@ Workout Cancelled
 The following workout has been cancelled:
 
 ${workout.title}
-Date: ${new Date(workout.date).toLocaleString()}
+Date: ${new Date(workout.date).toLocaleString('de-CH', { hourCycle: 'h23' })}
 ${workout.description ? `Description: ${workout.description}` : ''}
 
 The calendar event has been removed from your calendar.
@@ -77,13 +77,14 @@ The calendar event has been removed from your calendar.
       case 'update':
         subject = `Workout Updated: ${workout.title}`;
         const updateDate = new Date(workout.date);
-        const updateDateStr = new Intl.DateTimeFormat('en-US', { 
+        const updateDateStr = new Intl.DateTimeFormat('de-CH', {
           weekday: 'long',
           year: 'numeric',
           month: 'long', 
           day: 'numeric',
           hour: 'numeric',
           minute: '2-digit',
+          hourCycle: 'h23',
           timeZone: 'Europe/Zurich',
           timeZoneName: 'short'
         }).format(updateDate);
@@ -114,13 +115,14 @@ Your calendar has been updated with the latest details.
         subject = `Workout Invitation: ${workout.title}`;
         const createDate = new Date(workout.date);
         // Format date in a readable way - the date is stored in UTC but represents the local workout time
-        const createDateStr = new Intl.DateTimeFormat('en-US', { 
+        const createDateStr = new Intl.DateTimeFormat('de-CH', {
           weekday: 'long',
           year: 'numeric',
           month: 'long', 
           day: 'numeric',
           hour: 'numeric',
           minute: '2-digit',
+          hourCycle: 'h23',
           timeZone: 'Europe/Zurich',
           timeZoneName: 'short'
         }).format(createDate);
@@ -271,6 +273,7 @@ export async function notifyPollOptionAdded(
     year: 'numeric',
     hour: '2-digit',
     minute: '2-digit',
+    hourCycle: 'h23',
   }).format(when);
 
   const subject = `New date added to poll: ${poll.title}`;
@@ -357,6 +360,7 @@ export async function notifyCoachRegistrationChange(
     month: 'short',
     hour: '2-digit',
     minute: '2-digit',
+    hourCycle: 'h23',
     timeZone: 'Europe/Zurich',
   }).format(new Date(workout.date));
 

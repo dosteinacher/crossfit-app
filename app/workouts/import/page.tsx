@@ -248,7 +248,7 @@ export default function ImportWorkoutsPage() {
                       <td className="border border-gray-300 px-4 py-2 font-medium text-pure-ink">Time</td>
                       <td className="border border-gray-300 px-4 py-2 text-pure-text-light">Optional (default: 09:00)</td>
                       <td className="border border-gray-300 px-4 py-2 text-pure-text-light">
-                        "06:00" or "6:00 AM"
+                        "06:00"
                       </td>
                     </tr>
                     <tr>
