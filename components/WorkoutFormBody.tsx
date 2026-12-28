@@ -16,6 +16,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { Card, Button, ErrorMessage } from '@/components/ui';
 import PasteFirstWorkoutEditor from '@/components/PasteFirstWorkoutEditor';
+import TimeInput24 from '@/components/TimeInput24';
 import { classifyLines } from '@/lib/classifyLines';
 import { cleanPastedText } from '@/lib/pasteCleanup';
 
@@ -120,12 +121,11 @@ export default function WorkoutFormBody({
               </label>
               <label className="min-h-12 flex-1 rounded-sm border border-line bg-paper px-3 py-1.5">
                 <span className="block text-[11px] font-bold text-ink-2">Time</span>
-                <input
-                  type="time"
+                <TimeInput24
+                  id="workout-time"
                   value={time}
-                  onChange={(e) => onTimeChange(e.target.value)}
+                  onChange={onTimeChange}
                   required
-                  lang="de-CH"
                   className="w-full bg-transparent text-sm font-semibold text-ink focus:outline-none"
                 />
               </label>
@@ -253,13 +253,10 @@ export default function WorkoutFormBody({
             </div>
             <div>
               <label htmlFor="workout-time" className="mb-1.5 block text-sm font-bold text-ink">Time</label>
-              <input
-                id="workout-time"
-                type="time"
+              <TimeInput24
                 value={time}
-                onChange={(e) => onTimeChange(e.target.value)}
+                onChange={onTimeChange}
                 required
-                lang="de-CH"
                 className="min-h-12 w-full rounded-sm border border-line bg-paper px-3 py-2 text-base text-ink focus:border-ink focus:outline-none focus:ring-[3px] focus:ring-ink/15"
               />
             </div>
